@@ -96,12 +96,6 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | LTCMine.ru || 2,700,000 || PPS || - || 2.5% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || [http://ltcmine.ru/ Link] || RU || Dynamic || None || +
 |-
-| notroll.in || 750,000 || PPS || - || 5% || 2012-??-?? || N/A || [http://notroll.in/ Link] || CA || 32 || ? || +
-|-
-| coinpool.in || 25,000 || PPLNS || - || 0.7% || 2013-05-01 || N/A || [https://coinpool.in/ Link] || NO || Dynamic || ? || ?
-|-
-| nzlitecoin.com || 500 || PPLNS || 3% || - || 2013-05-10 || N/A || [https://nzlitecoin.com/ Link] || NZ || 1 || ? || ?
-|}
 
 
 === P2Pool Public Nodes ===
