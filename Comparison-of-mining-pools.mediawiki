@@ -76,8 +76,6 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | OzCoin || 40,000 || DGM || 2% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48653.0 Link] || [https://lc.ozcoin.net/ Link] || US || 2<sup>-12</sup> || ? || ?
 |-
-| Elitist Jerks || 300 || Proportional || 0% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=50274.0 Link] || [http://ejpool.info/ Link] || US || 2<sup>-12</sup>
-|-
 | suprnova.cc || 11,000 || Proportional || 0% || - || 2013-03-20 || [https://bitcointalk.org/index.php?topic=155289.0 Link] || [http://suprnova.cc/ Link] || DE || 2<sup>-12</sup>
 |-
 | Pool-X.eu || 80,000 || PPLNS || 3% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48688.0 Link] || [http://pool-x.eu/ Link] || FR || 2<sup>-14</sup> || ? || -
@@ -99,6 +97,8 @@ The following is a list of pull/push pools. You are required to register an acco
 | litecoinpool.org || 1,660,195 || PPS || - || 4% || 2011-11-05 || [https://bitcointalk.org/index.php?topic=50946.0 Link] || [http://www.litecoinpool.org/ Link] || UK || Adaptive || ? || +
 |-
 | LTCMine.ru || 2,700,000 || PPS || - || 2.5% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || [http://ltcmine.ru/ Link] || RU || Dynamic || None || +
+|-
+| Elitist Jerks || 11000 || Proportional || 0% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=50274.0 Link] || [http://ejpool.info/ Link] || US || 32
 |-
 
 
