@@ -82,8 +82,6 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | Ecki Co LTD || 2,000 || PPLNS || 1% || - || 2011-11-21 || [https://bitcointalk.org/index.php?topic=51229.0 Link] || [https://miner.ecki.net:444/ Link] || TH, DE || 2<sup>-14</sup> || ? || ?
 |-
-| NuKingsMiningCo || 1,000 || PPLNS || 0% || - || 2012-07-10 || [https://bitcointalk.org/index.php?topic=92603.0 Link] ||  [http://ltc.nushor.net Link] || US || 2<sup>-14</sup> || ? || ?
-|-
 | burnside's Pool || 153,000  || PPLNS || 0% || - || 2012-07-15 || [https://bitcointalk.org/index.php?topic=93540.0 Link] || [http://ltc.kattare.com/ Link] || US || 2<sup>-12</sup> || ? || -
 |-
 | Mining Foreman || 55,000  || PPLNS || 0% || - || 2013-03-23 || [http://forum.litecoin.net/index.php?topic=1388.0 Link] || [http://ltc.mining-foreman.org/ Link] || EU || 2<sup>-12</sup> || ? || ?
