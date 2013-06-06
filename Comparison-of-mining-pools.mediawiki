@@ -46,8 +46,6 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | MiningPool.nl || 78,500 || PPLNS || 0%! || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=192112 Link] || [http://miningpool.nl/ Link] || NL, EU || Adaptive || ? || ?
 |-
-| Litepool.in || 4,000 || PPLNS || 1% || - || 2013-05-04 || [https://forum.litecoin.net/index.php?topic=3419.0 Link] || [http://litepool.in/ Link] || SE, DE, EU || Adaptive || 0% || Yes
-|-
 | LaTinCoin.org || 20,000 || PPLNS || 0% || - || 2013-05-08 || [https://bitcointalk.org/index.php?topic=202491.0 Link] || [http://www.latincoin.org/ Link] || AR || Adaptive || ? || ?
 |-
 | Hypernova || 230,000 || CPPSRB (PPS) || - || 1% || 2013-04-28 || [https://bitcointalk.org/index.php?topic=190005.0 Link] || [http://hypernova.pw/ Link] || EU, US || Choosable per worker || ? || Stratum supporte
