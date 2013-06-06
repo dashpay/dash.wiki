@@ -67,7 +67,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 |Mine-Litecoin Stratum || 31,000 || PPLNS || 0% || 0% || 2012-05-2013 ||[https://forum.litecoin.net/index.php/topic,3760.0.html Link] || [http://mine-litecoin.com/ Link] || US || 2<sup>-16</sup> || 0% || +
 |-
-| give-me-ltc.com || 3,050,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || 2<sup>-14</sup> || ? || +
+| give-me-ltc.com || 3,500,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || Dynamic || ? || +
 |-
 | CrypDough.com || 6,000  || PPLNS || 0.5% || - || 2013-04-13 || [https://forum.litecoin.net/index.php/topic,2261.0.html Link] || [https://www.crypdough.com Link] || US || 2<sup>-12</sup> || ? || ?
 |-
