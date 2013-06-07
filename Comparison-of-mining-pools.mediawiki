@@ -64,7 +64,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | vvpool.com || 100,000 || PPLNS || 0% || - || 2013-05-5 || [http://vvpool.com/ Link] || [http://vvpool.com Link] || EU || 2<sup>-12</sup> || ? || ?
 |-
-| MyLTCPool.com || 13.000 || PPLNS + 20 LTC reward for first block || 1% || - || 2013-05-01 || [https://forum.litecoin.net/index.php/topic,3318.0.html Link] || [http://www.myltcpool.com/ Link] || EU || 2<sup>-12</sup> || 0 || Stratum Supported
+| MyLTCPool.com || 23.000 || PPLNS + 20 LTC reward for first block || 1% || - || 2013-05-01 || [https://forum.litecoin.net/index.php/topic,3318.0.html Link] || [http://www.myltcpool.com/ Link] || EU || 2<sup>-12</sup> || 0 || Stratum Supported
 |-
 | Coinotron || 3,900,000 || RBPPS || 2% || 5% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 192 || ? || +
 |-
