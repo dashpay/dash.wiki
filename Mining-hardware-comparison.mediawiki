@@ -253,6 +253,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 | GTX570 || 120 || ? ||800 || 2000 || Reaper v13 Beta || worksize 128, aggression 14, threads_per_gpu 1
 sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
+| GTX580 || 150 || ? ||? || ? || Cudaminer 2013-04-30 || 
+|-
 | GTX580 || 230 || ? ||911 || 2138 || Cudaminer 2013-04-10 || (Slight OC, auto miner settings) proof http://i.imgur.com/6mZN0b8.png in 32x7 config.
 |-
 | GTX580 (MSI Twin Frozr OC)|| 250 || ? ||930 || 2300 || Cudaminer 2013-04-10 || (Slight OC, auto miner settings, get's hot though).
