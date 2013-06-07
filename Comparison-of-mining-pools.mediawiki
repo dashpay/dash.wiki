@@ -30,6 +30,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | LTC24.com || 9,000 || PPLNS || 0% || - || 2013-06-05 || [https://forum.litecoin.net/index.php/topic,4187.0.html Link] || [http://ltc24.com/ Link] || EU, NL || 16 || 0% || Stratum supported
 |-
+| THeMiNDPooL.com || 11,000 || PPLNS || 0% || - || 2013-05-23 || [https://forum.litecoin.net/index.php/topic,4187.0.html Link] || [http://themindpool.com/ Link] || US || 63 || 0% || NO
 | give-me-ltc.com || 3,500,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || Dynamic || ? || +
 |-
 | Coinat.com || 130,000 || PPLNS || 0% || - || 2013-04-29 || [https://bitcointalk.org/index.php?topic=191169 Link] || [https://www.coinat.com/ Link] || EU, DE || 63 || 0 || Stratum Supported
