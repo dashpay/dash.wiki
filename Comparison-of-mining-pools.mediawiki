@@ -28,7 +28,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | NetcodePool.org || 300,000 || PPLNS + Prizes/Raffles - '''7870 Raffle Ongoing''' || 2% || - || 2013-04-06 || [http://forum.netcodepool.org/forum/ Link] || [http://www.netcodepool.org/ Link] || USA || Adaptive || 0% || Stratum supported
 |-
-| LTC24.com || 9,000 || PPLNS || 0% || - || 2013-06-05 || [https://forum.litecoin.net/index.php/topic,4187.0.html Link] || [http://ltc24.com/ Link] || EU, NL || 16 || 0% || Stratum supported
+| LTC24.com || 10,000 || PPLNS || 0% || - || 2013-06-05 || [https://forum.litecoin.net/index.php/topic,4187.0.html Link] || [http://ltc24.com/ Link] || EU, NL || 16 || 0% || Stratum supported
 |-
 | THeMiNDPooL.com || 11,000 || PPLNS + Prizes || 0% || - || 2013-05-23 || N/A || [http://themindpool.com/ Link] || US || 63 || 0% || NO
 | give-me-ltc.com || 3,500,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || Dynamic || ? || +
