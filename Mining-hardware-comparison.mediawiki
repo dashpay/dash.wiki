@@ -118,6 +118,8 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core i7 3630QM || 39 || 49 (W, sensor) || 3.293  || 4 (8 HT) || pooler's cpuminer v2.2.3 || -- || Windows 7 x64 || --
 |-
+| Intel Core i7 3630QM || 41 || ? || ?  || 4 (8 HT) || pooler's cpuminer v2.2.3 || -- || Windows 8 x64 || --
+|-
 | Intel Core i7 3770 || 60 || ? || 4.38  || 4 (8 HT) || pooler's cpuminer v2.2.2 || -- || Windows 7 x64 || bclck 107 mhz, Multiplier 41 
 |-
 | Intel HD4000 Graphics (i7-3770) || 17-18 || ? || 1600 (OC) || 1 || guiminer-scrypt 0.03 || -- || Windows 7, x64 || hashing while using pc with monitor on HD4000. reaper miner. thread conc: 4000; worksize: 64; vector&threads: 1; intensity: 10
