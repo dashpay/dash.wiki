@@ -43,7 +43,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | lite.coin-pool.com || 30,000 || PPLNS || 0% || - || 2013-05-08 ||[https://forum.litecoin.net/index.php/topic,3674.0.html Link] || [http://lite.coin-pool.com Link] || US || 63 || 0.1 || YES
 |-
-| ltcmining.de || 8,000 || PPLNS + 11 LTC for the top 10 shares within first 4 weeks|| 0% || - || 2013-05-28 || [https://www.ltcmining.de Link] || [http://www.ltcmining.de/ Link] || DE || Adaptive || 0% || Stratum not yet supported
+| ltcmining.de || 8,000 || Propotional + 11 LTC for the top 10 shares within first 4 weeks|| 0% || - || 2013-05-28 || [https://www.ltcmining.de Link] || [http://www.ltcmining.de/ Link] || DE || Adaptive || 0% || Stratum not yet supported
 |-
 | WeMineLTC.com || 3,000,000 || PPLNS || 0% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=169249.0 Link] || [http://www.WeMineLTC.com/ Link] || EU, US || Adaptive || ? || ?
 |-
