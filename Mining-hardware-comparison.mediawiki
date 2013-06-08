@@ -538,10 +538,12 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | 7970 || 522 || 250w TDP || 950 MHz || 1700 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ vectors 1 @ Aggression 13 @ threads_per_gpu 1 @ sharethreads 32 @ lookup_gap 2  @ gpu_thread_concurrency 24576 -- RAM OC'd to 1866MHz (Affect unknown), 13.2 drivers. A higher aggression results in lag and a lower rate. Full build: http://pcpartpicker.com/p/CLNL Would love to see the magic formula for 600KHash/s+
 |-
+| 7970 || 522 || 250w TDP || 950 MHz || 1700 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ vectors 1 @ Aggression 13 @ threads_per_gpu 1 @ sharethreads 32 @ lookup_gap 2  @ gpu_thread_concurrency 24576 -- RAM OC'd to 1866MHz (Affect unknown), 13.2 drivers. A higher aggression results in lag and a lower rate. Full build: http://pcpartpicker.com/p/CLNL Would love to see the magic formula for 600KHash/s+
+|-
 
 | 7970 || 525 || ? || 1050 MHz || 1900 MHz || cgminer 2.11.4 || -g 2 -I 18 -w 256 --gpu-powertune 20 --lookup-gap 2 --shaders 2048 --gpu-memclock 1900 --gpu-engine 1050.   Card is XFX Radeon HD 7970 Double D 3GB DDR5 2XmDP HDMI
 |-
-| 7970 || 682 || 204W || 1000 MHz || 1600 MHz || cgminer 2.10.4 || --shaders 2048 --thread-concurrency 8192 -I 13 -g 2 -w 256  Card is a Gigabyte GV-R797OC-3GD, Catalyst 12.10.  Wattage measured approx. with killawatt-ez.  Operating temp is 72C.  OC done with MSi Afterburner.  GUI interaction/100% cpu lowers hashrate slightly.
+| 7970 || 737 || ?|| 1050 MHz || 1250 MHz || cgminer 2.11.4 || --thread-concurrency 8192 -I 13 -g Card is a Powercolor HD7970 OC, Catalyst 13.1. voltage= 1.062
 |-
 | 7970 || 580 || ? || 1170 MHz || 1600 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ vectors 1 @ Aggression 13 @ threads_per_gpu 1 @ sharethreads 28 @ lookup_gap 2 @ gpu_thread_concurrency 24576, 13.1 drivers. -- Gigabyte GV-R797OC-3GD (GPU & RAM overclocked)
 |-
