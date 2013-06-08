@@ -99,7 +99,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | LTCMine.ru || 2,700,000 || PPS || - || 2.5% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || [http://ltcmine.ru/ Link] || RU || Dynamic || None || +
 |-
-| Elitist Jerks || 30,000 || PPS || 3% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=50274.0 Link] || [http://ejpool.info/ Link] || US || 32
+| Elitist Jerks || 30,000 || PPS || - || 3% || 2011-10-17 || [https://bitcointalk.org/index.php?topic=50274.0 Link] || [http://ejpool.info/ Link] || US || 32
 |-
 
 
