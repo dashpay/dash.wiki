@@ -433,6 +433,8 @@ sity 16 --lookup-gap 2 --worksize 64 --no-submit-stale
 |-
 | 6950 || 484 || ? || 920 MHz || 1300 MHz || Reaper v13 Beta 4 || Shaders Unlocked (not 6970 bios),  256 Worksize, Aggression 18, threads_per_gpu 2, sharethreads 4, lookup_gap 2, gpu_thread_concurrency 6144, long_polling yes
 |-
+| 6950 || 495 || ? || 916 MHz || 1375 MHz || cgminer 3.1.0 xubuntu || Unlocked shaders (6970 bios), --worksize 256 --intensity 19 --gpu-threads 1 --lookup-gap 2 --thread-concurrency 7500 
+|-
 | 6950 || 508.5 || ? || 950 MHz || 1320 MHz || Reaper v13 Beta 4 || aggression 18
 threads_per_gpu 2 (4 when cpu mining prevents loss of hashrate with all cpu cores fully loaded) worksize 256 sharethreads 4 lookup_gap 2 gpu_thread_concurrency 8144 Sapphire toxic 1536 SP
 |-
