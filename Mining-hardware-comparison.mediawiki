@@ -572,7 +572,7 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 Why you'd want to run this on a laptop is beyond me... 
 {| class="wikitable sortable"
 |-
-! Model !! kHash/s !! Watts !! Clock (MHz) !! Miner !! Command line arguments !! Operating system !! Notes
+! Model !! kHash/s !! Watts !! CPU (MHz) !! Memory (MHz) !! Miner !! Command line arguments !! Operating system !! Notes
 |-
 | ATI 8600M GT || 5 || ? || ? || ? || CudaMiner 4-22-13 || Dell 1520 Windows Vista
 |-
@@ -587,6 +587,8 @@ Why you'd want to run this on a laptop is beyond me...
 | GTX460M || 30 || ? || 675 || 1250 || Reaper v13 Beta || aggression 15
 |-
 | GTX460M || 55 || ? || ? || ? || Cudaminer 4-22-13 || Default (Sager NP8130)
+|-
+| Geforce GTX 670MX || 85-90 || ? || 736 || 1600 || Cudaminer 4-22-13 || -i 0 --no-autotune -C 1 || Windows 8 64-bit ||
 |-
 | Quadro K1000M || 16 || ? || 850 || Cudaminer 2013-04-30 || - || Windows 8 64-bit || Temp ~69c, ThinkPad W530
 |-
