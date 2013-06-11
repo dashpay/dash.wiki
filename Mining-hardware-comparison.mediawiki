@@ -588,7 +588,7 @@ Why you'd want to run this on a laptop is beyond me...
 |-
 | GTX460M || 55 || ? || ? || ? || Cudaminer 4-22-13 || Default (Sager NP8130)
 |-
-| Geforce GTX 670MX || 85-90 || ? || 736 || 1600 || Cudaminer 4-22-13 || -i 0 --no-autotune -C 1 || Windows 8 64-bit ||
+| Geforce GTX 670MX || 85-90 || ? || 736 || 1600 || Cudaminer 4-22-13 || -i 0 --no-autotune -C 1 ; 2 instances of Cudaminer running || Windows 8 64-bit ||
 |-
 | Quadro K1000M || 16 || ? || 850 || Cudaminer 2013-04-30 || - || Windows 8 64-bit || Temp ~69c, ThinkPad W530
 |-
