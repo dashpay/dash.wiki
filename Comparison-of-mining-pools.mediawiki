@@ -26,7 +26,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | Litepool.in || 55,000 || PPLNS + 0% fee for block finder + Prizes || 1% || - || 2013-05-04 || [https://forum.litecoin.net/index.php?topic=3419.0 Link] || [http://litepool.in/ Link] || SE, NL, EU || Adaptive || 0% || Stratum supported
 |-
-| Litepool.ru || 2,000 || PPLNS + Prizes || 0% || - || 2013-06-12 || [https://forum.btcsec.com/index.php?/topic/1596-novyi-pul-ltc-litecoin-litepoolru-0-pplns/ Link] || [http://litepool.ru/ Link] || RU, EU || Adaptive || 0% || Stratum supported
+| Litepool.ru || 3,000 || PPLNS + Prizes || 0% || - || 2013-06-12 || [https://forum.btcsec.com/index.php?/topic/1596-novyi-pul-ltc-litecoin-litepoolru-0-pplns/ Link] || [http://litepool.ru/ Link] || RU, EU || Adaptive || 0% || Stratum supported
 |-
 | LitecoinRain.org || 20,000 || PPLNS || 4% || - || 2013-05-01 || [http://litecoinrain.org/forum/ Link] || [http://litecoinrain.org/en/ Link] || UA || 2<sup>-12</sup> || ? || ?
 |-
