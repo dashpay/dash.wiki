@@ -530,6 +530,8 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | 7950 || 617 || ? || 1050 MHz || 1575 MHz || reaper v13 beta 4 || Aggression 20, GPU Thread Concurrency: 24768, Vectors: 1, Lookup Gap: 2, Work Size: 256, Share Threads: 32, Threads Per GPU: 1, avg temp: 83 degrees C (air conditioned server room - ambient 18 degrees), 13.1 drivers, Win7 x64, fan speed set to 90%, is an XFX Black Edition (Factory OC'd- and then tweaked with MSI AfterBurner)- speed quoted is average over a week.
 |-
+| 7950 || 627 || ? || 1050 MHz || 1450 MHz || cgminer 3.2.1 || -thread-concurrency 21712 -w 256 -i 19 --lookup-gap 2 -g 1 --gpu-powertune 20 // 1x Sapphire Vapor-X 7950 OC (factory OC + manual OC), avg temp is 65-69°C (depending on ambient temperature, mostly low temperatures), Catalyst 13.1, Win7 x64.
+|-
 | 7950 || 662 || ? || 1100 MHz || 1600 MHz || cgminer 3.1.0 || --thread-concurrency 21712 -w 256 -I 20 --lookup-gap 2 -g 1 --gpu-powertune 20 Catalyst 13.3 beta drivers, default openCL, win7 x64, Cards are Sapphire Dual-X 7950s.
 |-
 | 7950 || 684 || ? || 1138 MHz || 1500 MHz || cgminer 3.1.0 || --thread-concurrency 22400 -w 256 -I 20 --lookup-gap 2 -g 1 --gpu-powertune 20 Catalyst 13.4, default openCL, win8 x64, stock cooler with a modification ((( (92C), MSI 7950 reference with BOOST, only benchmark http://uploads.ru/lHfQ0.jpg
