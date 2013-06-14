@@ -26,6 +26,8 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | Litepool.in || 55,000 || PPLNS + 0% fee for block finder + Prizes || 1% || - || 2013-05-04 || [https://forum.litecoin.net/index.php?topic=3419.0 Link] || [http://litepool.in/ Link] || SE, NL, EU || Adaptive || 0% || Stratum supported
 |-
+| ltcmining.de || 11,000 || Propotional + 11 LTC for the top 10 shares within first 4 weeks|| 0% || - || 2013-05-28 || [https://www.ltcmining.de Link] || [http://www.ltcmining.de/ Link] || DE || Adaptive || 0% || Stratum not yet supported
+|-
 | Litepool.ru || 5,000 || PPLNS + Prizes || 0% || - || 2013-06-12 || [https://forum.btcsec.com/index.php?/topic/1596-novyi-pul-ltc-litecoin-litepoolru-0-pplns/ Link] || [http://litepool.ru/ Link] || RU, EU || Adaptive || 0% || Stratum supported
 |-
 | LitecoinRain.org || 20,000 || PPLNS || 4% || - || 2013-05-01 || [http://litecoinrain.org/forum/ Link] || [http://litecoinrain.org/en/ Link] || UA || 2<sup>-12</sup> || ? || ?
@@ -47,8 +49,6 @@ The following is a list of pull/push pools. You are required to register an acco
 | Cryptopool.info || 25,000 || PPLNS || 0% || - || 2013-05-15 || [https://forum.litecoin.net/index.php/topic,3355.0.html Link] || [http://cryptopool.info Link] || EU - Netherlands || Dynamic VARDIFF || 0% || YES, stratum fully supported
 |-
 | lite.coin-pool.com || 30,000 || PPLNS || 0% || - || 2013-05-08 ||[https://forum.litecoin.net/index.php/topic,3674.0.html Link] || [http://lite.coin-pool.com Link] || US || 63 || 0.1 || YES
-|-
-| ltcmining.de || 8,000 || Propotional + 11 LTC for the top 10 shares within first 4 weeks|| 0% || - || 2013-05-28 || [https://www.ltcmining.de Link] || [http://www.ltcmining.de/ Link] || DE || Adaptive || 0% || Stratum not yet supported
 |-
 | WeMineLTC.com || 3,000,000 || PPLNS || 0% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=169249.0 Link] || [http://www.WeMineLTC.com/ Link] || EU, US || Adaptive || ? || ?
 |-
