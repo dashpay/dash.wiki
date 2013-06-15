@@ -24,6 +24,8 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
+| WeLoveLTC.com || 20,000 || PPLNS || 0% || - || 2013-05-29 || None || [http://www.weloveltc.com/ Link] || US || 32 || ? || Stratum Supported
+|-
 | NetcodePool.org || 450,000 || PPLNS + Prizes/Raffles - '''7870 Raffle Ongoing''' || 2% || - || 2013-04-06 || [http://forum.netcodepool.org/forum/ Link] || [http://www.netcodepool.org/ Link] || USA || Adaptive || 0% || Stratum supported
 |-
 | Litepool.in || 55,000 || PPLNS + 0% fee for block finder + Prizes || 1% || - || 2013-05-04 || [https://forum.litecoin.net/index.php?topic=3419.0 Link] || [http://litepool.in/ Link] || SE, NL, EU || Adaptive || 0% || Stratum supported
@@ -43,8 +45,6 @@ The following is a list of pull/push pools. You are required to register an acco
 | LTC24.com || 36,000 || PPLNS || 0% || - || 2013-06-05 || [https://forum.litecoin.net/index.php/topic,4187.0.html Link] || [http://ltc24.com/ Link] || EU, NL || 16 || 0% || Stratum supported
 |-
 | give-me-ltc.com || 3,500,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || Dynamic || ? || +
-|-
-| WeLoveLTC.com || 20,000 || PPLNS || 0% || - || 2013-05-29 || None || [http://www.weloveltc.com/ Link] || US || 2<sup>-14</sup> || ? || Stratum Supported
 |-
 | Cryptopool.info || 25,000 || PPLNS || 0% || - || 2013-05-15 || [https://forum.litecoin.net/index.php/topic,3355.0.html Link] || [http://cryptopool.info Link] || EU - Netherlands || Dynamic VARDIFF || 0% || YES, stratum fully supported
 |-
