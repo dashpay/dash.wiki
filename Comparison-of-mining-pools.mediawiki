@@ -135,4 +135,6 @@ All P2Pool's payment methods are based on PPNLS - Pay Per Last N Shares. Similar
 | Fabulous Panda Pool || 120 || 0.5% || 2013-05-27 || [http://pool.fabulouspanda.co.uk:9327 Link] || [http://fabulouspanda.co.uk Link] || France || Adaptive || Paid to miners || Yes
 |-
 | CoinFactory || 790 || 1% || 2013-06-08 || - || [http://coinfactory.net/ Link] || Ireland || Adaptive || Paid to miners || Yes
+|-
+| Play4.co.uk || 5090 || 1% || 2013-06-08 || - || [http://play4.co.uk Link] || UK || Adaptive || Paid to miners || Yes
 |}
