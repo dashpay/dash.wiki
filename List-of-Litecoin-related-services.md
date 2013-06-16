@@ -124,6 +124,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 * [http://ltcmine.ru/ Ltcmine.ru]
 * [http://ltc.wincoin.com/ ltc.wincoin.com]
 * [http://litecoinrain.org/en/ Litecoin mining pool]
+* [http://play4.co.uk/ Litecoin mining p2pool low fee]
 
 = Open Source =
 * [http://forum.litecoin.net/index.php/topic,533.0.html Litecoin Faucet]
