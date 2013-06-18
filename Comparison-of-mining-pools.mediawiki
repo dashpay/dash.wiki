@@ -24,7 +24,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
-| Litepool.ru || 8,000 || PPLNS + Prizes || 0% || - || 2013-06-12 || [https://forum.btcsec.com/index.php?/topic/1596-novyi-pul-ltc-litecoin-litepoolru-0-pplns/ Link] || [http://litepool.ru/ Link] || RU, EU || Adaptive || 0% || Stratum supported
+| Litepool.ru || 10,000 || PPLNS + Prizes || 0% || - || 2013-06-12 || [https://forum.btcsec.com/index.php?/topic/1596-novyi-pul-ltc-litecoin-litepoolru-0-pplns/ Link] || [http://litepool.ru/ Link] || RU, EU || Adaptive || 0% || Stratum supported
 |-
 | WeLoveLTC.com || 20,000 || PPLNS || 0% || - || 2013-05-29 || None || [http://www.weloveltc.com/ Link] || US || 32 || ? || Stratum Supported
 |-
