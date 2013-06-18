@@ -24,6 +24,8 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
+| WeLoveLTC.com || 20,000 || PPLNS || 0% || - || 2013-05-29 || None || [http://www.weloveltc.com/ Link] || US || 32 || ? || Stratum Supported
+|-
 | ltc.hashfaster.com || ?? || Proportional + 5 LTC block reward for finder. || 0% || - || 2013-06-17 || [http://ltc.hashfaster.com Link] || [http://ltc.hashfaster.com/ Link] || IL, USA || 16 || 0% || Stratum supported
 
 |-
@@ -33,8 +35,6 @@ The following is a list of pull/push pools. You are required to register an acco
 | Litepool.in || 60,000 || PPLNS + 0% fee for block finder + Prizes || 1% || - || 2013-05-04 || [https://forum.litecoin.net/index.php?topic=3419.0 Link] || [http://litepool.in/ Link] || SE, NL, EU || Adaptive || 0% || Stratum supported
 |-
 | Litepool.ru || 8,000 || PPLNS + Prizes || 0% || - || 2013-06-12 || [https://forum.btcsec.com/index.php?/topic/1596-novyi-pul-ltc-litecoin-litepoolru-0-pplns/ Link] || [http://litepool.ru/ Link] || RU, EU || Adaptive || 0% || Stratum supported
-|-
-| WeLoveLTC.com || 20,000 || PPLNS || 0% || - || 2013-05-29 || None || [http://www.weloveltc.com/ Link] || US || 32 || ? || Stratum Supported
 |-
 | Coinat.com || 130,000 || PPLNS || 0% || - || 2013-04-29 || [https://bitcointalk.org/index.php?topic=191169 Link] || [https://www.coinat.com/ Link] || EU, DE || 63 || 0 || Stratum Supported
 |-
