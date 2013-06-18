@@ -24,6 +24,9 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
+| ltc.hashfaster.com || ?? || Proportional + 5 LTC block reward for finder. || 0% || - || 2013-06-17 || [http://ltc.hashfaster.com Link] || [http://ltc.hashfaster.com/ Link] || IL, USA || 16 || 0% || Stratum supported
+
+|-
 | MinandoLTC || 1,500 || PPLNS + No registration required + Instant Pay || 2% || - || 2013-06-07 || [https://bitcointalk.org/index.php?topic=193023 Link] [https://forum.litecoin.net/index.php/topic,4400.0.html Link] [https://forum.litecoin.net/index.php/topic,4398.0.html Link] || [http://minandoltc.no-ip.org:11327 Link] || SPAIN || Adaptive || 0% || Stratum supported
 
 |-
