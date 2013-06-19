@@ -25,8 +25,10 @@ The following is a list of pull/push pools. You are required to register an acco
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
 | lite.coin-pool.com || 30,000 || PPLNS - Next 20 block finders get 2 LTC BONUS || 0% || - || 2013-05-08 ||[https://forum.litecoin.net/index.php/topic,3674.0.html Link] || [http://lite.coin-pool.com Link] || US || 63 || 0.1 || YES
-| -
+|-
 | Litepool.ru || 18,000 || PPLNS + Prizes || 0% || - || 2013-06-12 || [https://forum.btcsec.com/index.php?/topic/1596-novyi-pul-ltc-litecoin-litepoolru-0-pplns/ Link] || [http://litepool.ru/ Link] || RU, EU || Adaptive || 0% || Stratum supported
+|-
+| WeMineLTC.com || 3,600,000 || PPLNS || 0% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=169249.0 Link] || [http://www.WeMineLTC.com/ Link] || EU, US || Adaptive || 0 || YES
 |-
 | WeLoveLTC.com || 20,000 || PPLNS || 0% || - || 2013-05-29 || None || [http://www.weloveltc.com/ Link] || US || 32 || ? || Stratum Supported
 |-
@@ -55,8 +57,6 @@ The following is a list of pull/push pools. You are required to register an acco
 | give-me-ltc.com || 3,500,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || Dynamic || ? || +
 |-
 | Cryptopool.info || 25,000 || PPLNS || 0% || - || 2013-05-15 || [https://forum.litecoin.net/index.php/topic,3355.0.html Link] || [http://cryptopool.info Link] || EU - Netherlands || Dynamic VARDIFF || 0% || YES, stratum fully supported
-|-
-| WeMineLTC.com || 3,000,000 || PPLNS || 0% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=169249.0 Link] || [http://www.WeMineLTC.com/ Link] || EU, US || Adaptive || ? || ?
 |-
 | PooledBits.com || 105,000 || PPLNS || 0% || - || 2013-04-12 || [http://pooledbits.com/ Link] || [http://pooledbits.com/ Link] || US || Adaptive || ? || ?
 |-
