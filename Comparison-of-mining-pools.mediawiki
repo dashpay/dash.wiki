@@ -24,9 +24,9 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
-| lite.coin-pool.com || 30,000 || PPLNS - Next 20 block finders get 2 LTC BONUS || 0% || - || 2013-05-08 ||[https://forum.litecoin.net/index.php/topic,3674.0.html Link] || [http://lite.coin-pool.com Link] || US || 63 || 0.1 || YES
+| Litepool.ru || 17,000 || PPLNS + Prizes || 0% || - || 2013-06-12 || [https://forum.btcsec.com/index.php?/topic/1596-novyi-pul-ltc-litecoin-litepoolru-0-pplns/ Link] || [http://litepool.ru/ Link] || RU, EU || Adaptive || 0% || Stratum supported
 |-
-| Litepool.ru || 18,000 || PPLNS + Prizes || 0% || - || 2013-06-12 || [https://forum.btcsec.com/index.php?/topic/1596-novyi-pul-ltc-litecoin-litepoolru-0-pplns/ Link] || [http://litepool.ru/ Link] || RU, EU || Adaptive || 0% || Stratum supported
+| lite.coin-pool.com || 30,000 || PPLNS - Next 20 block finders get 2 LTC BONUS || 0% || - || 2013-05-08 ||[https://forum.litecoin.net/index.php/topic,3674.0.html Link] || [http://lite.coin-pool.com Link] || US || 63 || 0.1 || YES
 |-
 | WeMineLTC.com || 3,600,000 || PPLNS || 0% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=169249.0 Link] || [http://www.WeMineLTC.com/ Link] || EU, US || Adaptive || 0 || YES
 |-
