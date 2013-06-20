@@ -26,9 +26,9 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | Litepool.in || 60,000 || PPLNS + 0% fee for block finder + Prizes || 1% || - || 2013-05-04 || [https://forum.litecoin.net/index.php?topic=3419.0 Link] || [http://litepool.in/ Link] || SE, NL, EU || Adaptive || 0% || Stratum supported
 |-
-| PooledBits.com || 80,000 || PPLNS || 0% || - || 2013-04-12 || [http://pooledbits.com/ Link] || [http://pooledbits.com/ Link] || US || Adaptive || ? || ?
+| Litepool.ru || 17,000 || PPLNS + Prizes || 0% || - || 2013-06-12 || [https://forum.btcsec.com/index.php?/topic/1596-novyi-pul-ltc-litecoin-litepoolru-0-pplns/ Link] || [http://litepool.ru/ Link] || RU, EU || Adaptive || 0,1 || Stratum supported
 |-
-| Litepool.ru || 9,000 || PPLNS + Prizes || 0% || - || 2013-06-12 || [https://forum.btcsec.com/index.php?/topic/1596-novyi-pul-ltc-litecoin-litepoolru-0-pplns/ Link] || [http://litepool.ru/ Link] || RU, EU || Adaptive || 0,1 || Stratum supported
+| PooledBits.com || 80,000 || PPLNS || 0% || - || 2013-04-12 || [http://pooledbits.com/ Link] || [http://pooledbits.com/ Link] || US || Adaptive || ? || ?
 |-
 | WeLoveLTC.com || 40,000 || PPLNS || 0% || - || 2013-05-29 || None || [http://www.weloveltc.com/ Link] || US || 63 || ? || Stratum Supported
 |-
