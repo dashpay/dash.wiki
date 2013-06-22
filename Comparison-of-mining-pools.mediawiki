@@ -24,6 +24,8 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
+| Litepool.in || 60,000 || PPLNS + 0% fee for block finder + Prizes || 1% || - || 2013-05-04 || [https://forum.litecoin.net/index.php?topic=3419.0 Link] || [http://litepool.in/ Link] || SE, NL, EU || Adaptive || 0% || Stratum supported
+|-
 | NetcodePool.org || 550,000 || PPLNS + Prizes/Raffles - '''1oz Silver Bar(s) Raffle Ongoing!''' || 2% || - || 2013-04-06 || [http://forum.netcodepool.org/forum/ Link] || [http://www.netcodepool.org/ Link] || USA/EU || Adaptive || 0% || Stratum supported
 |-
 | Litepool.in || 60,000 || PPLNS + 0% fee for block finder + Prizes || 1% || - || 2013-05-04 || [https://forum.litecoin.net/index.php?topic=3419.0 Link] || [http://litepool.in/ Link] || SE, NL, EU || Adaptive || 0% || Stratum supported
