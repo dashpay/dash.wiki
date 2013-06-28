@@ -504,6 +504,8 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | 7870 Ghz || 394kH/s || ? || 925 MHz || 1375 MHz || cgminer 2.11.4 || TC 14208, WS 256, Intensity 19, G 1
 |-
+| 7870 Ghz || 397kH/s || ? || 925 MHz || 1450 Mhz || cgminer 3.2.2 || TC15360, -w 256 --shaders 1280 -g1 --gpu-engine 925 --gpu-mem 1450 --gpu-powertune 20 --lookup-gap 2 
+|-
 | 7870 Ghz Interactive || ~385kH/s || ? || 1190 MHz || 1500 MHz || cgminer 2.11.4 || Intensity 12, , tc: 8192, g: 2, lg: 2, ws: 256
 |-
 | 7870 Ghz Interactive || 400kH/s 350WU/m || ? || 1300 MHz || 1500 MHz || cgminer 2.11.3 || Intensity 12, voltage 1.219v, tc: 8192, g: 2, lg: 2, ws: 256
