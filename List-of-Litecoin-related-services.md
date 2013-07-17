@@ -93,6 +93,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 * [http://www.btc-e.com/ BTC-E]
 * [http://www.vircurex.com/ Vircurex]
 * [https://www.omnicoins.com/ Omnicoins]
+* [http://www.litetree.com/ LiteTree]
 
 = Mining Calculators =
 * [http://allchains.info/ Allchains]
