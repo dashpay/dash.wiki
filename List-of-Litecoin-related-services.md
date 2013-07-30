@@ -90,6 +90,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 * [http://ltcpak.com/] - Exchange litecoins for moneypak
 
 = Exchanges =
+* [http://www.crypto.st/ Crypto Street]
 * [http://www.btc-e.com/ BTC-E]
 * [http://www.vircurex.com/ Vircurex]
 * [https://www.omnicoins.com/ Omnicoins]
