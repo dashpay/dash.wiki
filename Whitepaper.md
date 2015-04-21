@@ -7,7 +7,7 @@ _**Abstract**. A crypto-currency based on Bitcoin, the work of Satoshi Nakamoto,
 
 ### 1 Introduction
 
-Bitcoin [1] is a cryptocurrency that has emerged as a popular medium of exchange and is the first digital currency that has attracted a substantial number of users[2]. Since it’s inception in 2009, Bitcoin has been rapidly growing in mainstream adoption and merchant usage[3]. A main issue with the acceptance of Bitcoin in point-of-sale situations is the time required to wait for the network to confirm the transaction made is valid, alternatively payment companies have created methods to allow vendors to take zero-confirmation transactions, but these solutions utilize a trusted counterparty to mediate the transaction outside of the protocol. 
+Bitcoin [1] is a cryptocurrency that has emerged as a popular medium of exchange and is the first digital currency that has attracted a substantial number of users [2]. Since it’s inception in 2009, Bitcoin has been rapidly growing in mainstream adoption and merchant usage [3]. A main issue with the acceptance of Bitcoin in point-of-sale situations is the time required to wait for the network to confirm the transaction made is valid, alternatively payment companies have created methods to allow vendors to take zero-confirmation transactions, but these solutions utilize a trusted counterparty to mediate the transaction outside of the protocol. 
 
 Bitcoin provides pseudonymous transactions in a public ledger, with a one-to-one relationship between sender and receiver. This provides a permanent record of all transactions that have ever taken place on the network [5]. Bitcoin is widely known in academic circles to provide a low level of privacy, although with this limitation many people still entrust their financial history to it’s blockchain.  
 
@@ -17,11 +17,10 @@ Dash is the first privacy-centric cryptographic currency based on the work of Sa
 
 Full nodes are servers running on a p2p network, that allow peers to use them to receive updates about the events on the network. These nodes require significant amounts of traffic and other resources that carry substantial cost. As a result, on the Bitcoin network a steady decrease in the amount of these nodes has been observed for some time [7] and as a result block propagation have been upwards of 40 seconds[14]. Many solutions have been proposed such as a new reward scheme by Microsoft Research [4] and the Bitnodes incentive program [6]. 
 
-![Figure 1: Full nodes in the spring of 2014](images/img00.png)
-_Figure 1: Full nodes in the spring of 2014_
+![Figure 1: Bitcoin Full nodes in the spring of 2014](images/img00.png)
+_Figure 1: Bitcoin Full nodes in the spring of 2014_
 
-These nodes are very important to the health of the network. They provide clients with the ability to synchronize and quick propagation of messages throughout the network. We propose adding a secondary network, known as the Dash Masternode network. These nodes will have high availability and provide a required level of service to the network in order to take part in the Masternode Reward Program. 
-coin
+These nodes are very important to the health of the network. They provide clients with the ability to synchronize and quick propagation of messages throughout the network. We propose adding a secondary network, known as the Dash Masternode network. These nodes will have high availability and provide a required level of service to the network in order to take part in the Masternode Reward Program.
 
 #### 2.1 Masternode Reward Program - Cost and Payments
 
@@ -85,7 +84,7 @@ With the addition of the Masternode network and the collateral requirements, we 
 
 For an example implementation of a trustless quorum see InstantX[9], which uses quorums to approve transactions and lock the inputs or the proof-of-service implementation[10].
 
-Another example use for trustless quorums can include utilizing the masternode network as a decentralized oracle for financial markets, making secure decentralized contracts a possibility. As an example contract, if AAPL is over $300 on Dec 31, 2016 pay public key A, otherwise pay public key B. 
+Another example use for trustless quorums can include utilizing the masternode network as a decentralized oracle for financial markets, making secure decentralized contracts a possibility. As an example contract, if Apple Stock (AAPL) is over $300 on Dec 31, 2016 pay public key A, otherwise pay public key B. 
 
 #### 2.4 Roles and Proof-Of-Service
 
@@ -126,7 +125,7 @@ Masternodes are originally formed by sending 1000 DASH to a specific address in 
 
 A cold mode is made possible by utilizing the secondary private key on two separate machines. The primary “hot” client signs the 1000 DASH input including the secondary signing private key in the message. Soon after the “cold” client sees a message including its secondary key and activates as a Masternode. This allows the “hot” client to be deactivated (client turned off) and leaves no possibility of an attacker gaining access to the 1000 DASH by gaining access to the Masternode after activation. 
 
-Upon starting a Masternode sends a “Masternode Announce” message to the network, containing:
+Upon starting, a Masternode sends a “Masternode Announce” message to the network, containing:
 
 _Message: (1K DASH Input, Reachable IP Address, Signature, Signature Time, 1K Dash Public Key, Secondary Public Key, Donation Public Key, Donation Percentage)_
 
@@ -146,13 +145,13 @@ To ensure that each Masternode is paid it’s fair share of the block reward, th
 
 We propose a strategy where Masternodes form quorums, select a winning Masternode and broadcast their message. After N messages have been broadcast to select the same target payee, a consensus will be formed and that block in question will be required to pay that Masternode. 
 
-When mining on the network, pool software (websites that merge the efforts of individual miners) use the RPC API interface to get information about how to make a block. To pay the Masternodes this interface must be extended by adding a secondary payee to GetBlockTemplate. Pools then propagate their successfully mined blocks, with a split payment between themselves and a Masternode. 
+When mining on the network, pool software (websites that merge the efforts of individual miners) use the RPC API interface to get information about how to make a block. To pay the Masternodes, this interface must be extended by adding a secondary payee to GetBlockTemplate. Pools then propagate their successfully mined blocks, with a split payment between themselves and a Masternode. 
 
 ### 3 Darksend
 
 We believe it’s important to have a standard trust-less implementation for improving the privacy of it’s users in the reference client that provides a high degree of privacy. Other clients such as electrum, Android and iPhone will also have the same anonymity layer implemented directly and utilize the protocol extensions. This allows users a common experience anonymizing funds using a well understood system.
 
-Darksend is an improved and extended version of the CoinJoin. In addition to the core concept of CoinJoin, we employ a series of improvements such as decentralization, strong anonymity by using a chaining approach , denominations and passive ahead-of-time mixing.
+Darksend is an improved and extended version of the CoinJoin. In addition to the core concept of CoinJoin, we employ a series of improvements such as decentralization, strong anonymity by using a chaining approach, denominations and passive ahead-of-time mixing.
 
 The greatest challenge when improving privacy and fungibility of a crypto-currency is doing it in a way that does not obscure the entire blockchain. In Bitcoin based crypto currencies, one can tell which outputs are unspent and which are not, commonly called UTXO, which stands for unspent transaction output. This results in a public ledger that allows any user to act as guarantor of the integrity of transactions. The Bitcoin protocol is designed to function without the participation of trusted counterparties, in their absence, it is critical that auditing capabilities remain readily accessible to the users through the public blockchain. Our goal is to improve privacy and fungibility without losing these key elements that we believe make a successful currency.
 
@@ -160,30 +159,30 @@ By having a decentralized mixing service within the currency we gain the ability
 
 To improve the fungibility and keep the integrity of the public blockchain, we propose using an ahead-of-time decentralized trustless mixing strategy. To be effective at keeping the currency fungible, this service is directly built into the currency, easy to use and safe for the average user.
 
-#### 3.1 Tracing Coinjoin By Amounts
+#### 3.1 Tracing CoinJoin By Amounts
 
-A common strategy in existing Bitcoin implementations of Coinjoin is simply merging transactions together. This exposes the users to various methods of following the the users coins through these joined transaction. 
-![Figure 2: An example Coinjoin transaction with 2 users [11][12]](images/img04.png)
-_Figure 2: An example Coinjoin transaction with 2 users [11][12]_
+A common strategy in existing Bitcoin implementations of CoinJoin is simply merging transactions together. This exposes the users to various methods of following the the users coins through these joined transaction. 
+![Figure 2: An example CoinJoin transaction with 2 users [11][12]](images/img04.png)
+_Figure 2: An example CoinJoin transaction with 2 users [11][12]_
 
 In this transaction, 0.05BTC was sent through the mixer. To identify the source of the money, one simply has to add up the values on the right until they match one of the values on the left.
 
 Breaking apart the transaction:
 
-- 0.05+0.0499+0.0001(fee) = 0.10BTC.
-- 0.0499+0.05940182+0.0001(fee) = 0.10940182BTC.
+- 0.05 + 0.0499 + 0.0001(fee) = 0.10BTC.
+- 0.0499 + 0.05940182 + 0.0001(fee) = 0.10940182BTC.
 
 This gets exponentially more difficult as more users are added to the mixer. However, these sessions can be retroactively de-anonymized at any point in the future.
 
 #### 3.2 Through linking and Forward Linking
 
-In other proposed implementations of Coinjoin, it’s possible that a user anonymizes money then eventually sends change from that transaction to an exchange or other entity that knows the users identity. This breaks the anonymity and allows the entity to walk backwards through that users transactions. We call this type of attack “Forward Linking”
+In other proposed implementations of CoinJoin, it’s possible that a user anonymizes money then eventually sends change from that transaction to an exchange or other entity that knows the users identity. This breaks the anonymity and allows the entity to walk backwards through that users transactions. We call this type of attack “Forward Linking”
 
 
 ![Figure 3: Forward Change Linking](images/img05.png)
 _Figure 3: Forward Change Linking_
 
-In this example, Alice anonymizes 1.2BTC, which goes to 2 outputs, 1BTC and 0.2BTC. She then spends .7BTC from the 1BTC output, receiving change of 0.3BTC. That 0.3BTC then goes to an identifiable source, confirming Alice also spent the .7BTC in the prior transaction.
+In this example, Alice anonymizes 1.2BTC, which goes to 2 outputs, 1BTC and 0.2BTC. She then spends 0.7BTC from the 1BTC output, receiving change of 0.3BTC. That 0.3BTC then goes to an identifiable source, confirming Alice also spent the 0.7BTC in the prior transaction.
 
 To identify the sender of the anonymous transaction, start at the “exchange” transaction and go backwards in the blockchain till you get to the “Alice sends 0.7BTC anonymously”. As the exchange, you know it was your user who just recently bought something anonymously, thus breaking the anonymity completely. We call this type of attack “Through Change Linking”.
 
@@ -195,7 +194,7 @@ In the second example, Alice buys 1.2 BTC from coinbase, then anonymizes this am
 
 By combining the change from the anonymous transaction (0.3BTC) and the change she received from the CoinJoin transaction, you can link the entire history before and after, completely breaking the anonymity. 
 
-#### 3.3 Improved Privacy and DOS resistance 
+#### 3.3 Improved Privacy and Denial of service (DOS) resistance 
 
 Darksend uses the fact that a transaction can be formed by multiple parties and made out to multiple parties to merge funds together in a way where they can’t be uncoupled thereafter. Given that all Darksend transactions are setup for users to pay themselves, the system is highly secure against theft and users coins always remain safe.  Currently to mix using DarkSend requires at least 3 participants.
 
@@ -222,7 +221,7 @@ Table 2. How many users could possibly be involved in N mixing sessions.
 
 #### 3.5 Security Considerations
 
-As transactions are merged, Masternodes can possibly “snoop” on users funds as they pass through. This is not considered a serious limitation due to the requirement for Masternode’s to hold 1000 DASH and the fact that users utilize random Masternodes that they select to host their joins. The probability of following a transaction throughout a chaining event can be calculated as follows
+As transactions are merged, Masternodes can possibly “snoop” on users funds as they pass through. This is not considered a serious limitation due to the requirement for Masternode’s to hold 1000 DASH and the fact that users utilize random Masternodes that they select to host their joins. The probability of following a transaction throughout a chaining event can be calculated as follows:
 
 
 | Attacker Controlled Masternodes / Total Masternodes | Depth Of The Chain | Probability of success ![(n/t)r](images/img03.png) | DASH Required |
@@ -242,13 +241,14 @@ As transactions are merged, Masternodes can possibly “snoop” on users funds 
 
 Table 3. The probability of follow a Darksend transaction on the network given the attacker controls N Nodes. 
 
-Where:
-_n_ is the total number of nodes controlled by the attacker
-_t_ is the total number of Masternodes in the network
-_r_ is the depth of the chain
-The selection of Masternodes is random
+Where:  
+_n_ is the total number of nodes controlled by the attacker  
+_t_ is the total number of Masternodes in the network  
+_r_ is the depth of the chain  
 
-Considering the limited supply of DASH (5.3 million at the time of writing) and the low liquidity available on the market, it becomes an impossibility to attain a large enough number of Masternodes to succeed at such an attack.  
+The selection of Masternodes is random.
+
+Considering the limited supply of DASH (5.3 million at the time of writing, April 2015) and the low liquidity available on the market, it becomes an impossibility to attain a large enough number of Masternodes to succeed at such an attack.  
 
 Extending the system by blinding Masternodes to the transactions taking place on their node will also greatly enhance the security of the system. 
 
@@ -266,11 +266,11 @@ This will allow vendors to use mobile devices in place of traditional POS system
 
 ### 5 Additional Improvements
 
-#### 5.1 x11 
+#### 5.1 x11 hashing algorithm
 
 x11 is a widely used hashing algorithm, which takes a different approach, known as algorithm chaining. x11 consists of all 11 SHA3 contestants[13], each hash is calculated then submitted to the next algorithm in the chain. By utilizing multiple algorithms, the likelihood that an ASIC is created for the currency is minimal until a later part of it’s life cycle.
 
-In the life cycle of Bitcoin, mining began with hobbyists which used CPUs to mine the currency, then shortly after GPU software was created, which quickly replaced the CPUs. Years after the GPUs cycle, ASICs or Application Specific Integrated Circuits were created, which quickly replaced the GPUs. 
+In the life cycle of Bitcoin, mining began with hobbyists which used Central Processing Units (CPUs) to mine the currency, then shortly after Graphics Processing Units (GPUs) software was created, which quickly replaced the CPUs. Years after the GPUs cycle, ASICs or Application Specific Integrated Circuits were created, which quickly replaced the GPUs. 
 
 Due to the complexity and die size required to create an ASIC for mining x11, we expect that it will take considerably longer than it did in Bitcoin, allowing for hobbyists to take part in the mining for a longer period of time. We believe this is highly important for good distribution and growth of a cryptocurrency.
 
