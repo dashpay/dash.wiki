@@ -1,1 +1,0 @@
-This page has moved to: http://litecoin.info/Node-litecoin
