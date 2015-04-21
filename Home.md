@@ -1,1 +1,1 @@
-## We have moved! Our new address is: http://litecoin.info
+## Dash: A Privacy-Centric Crypto-Currency https://www.dashpay.io
