@@ -1,1 +1,0 @@
-This page has moved to: http://litecoin.info/Comparison_between_Litecoin_and_Bitcoin
