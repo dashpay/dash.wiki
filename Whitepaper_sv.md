@@ -1,6 +1,6 @@
 ## Dash: En privatcentrisk kryptovaluta
 
-Evan Duffield - evan@dashpay.io
+Evan Duffield - evan@dashpay.io  
 Daniel Diaz - daniel@dashpay.io
 
 _**Abstract**: En kryptovaluta baserad på Bitcoin, Satoshi Nakamotos verk med olika förbättringar så som ett tvåskiktsincentiviserat nätverk, känd som Masternode-nätverket. Andra förbättringar inkluderar: Darksend för att öka fungibiliteten och InstantX som möjliggör omedelbara överföringsbekräftelser utan en centraliserad auktoritet._
@@ -83,9 +83,9 @@ För närvarande har Dash-nätverket ~2400 aktiva Masternoder[8]. Genom att krä
 
 Med tillägget av Masternode-nätverket och säkerhetskraven kan vi använda det sekundära nätverk till att utföra högst känsliga uppgifter på ett tillitslöst vis där ingen enskild part kan kontrollera utkomsten. Genom att att välja "N pseudo random Masternodes" från den totala poolen att utföra samma uppgift kan dessa noder agera som ett orakel utan att hela nätverket måste utföra uppgiften.
 
-Till exempel, implementeringen av ett tillitslöst kvorum (se InstantX[9], vilken använder kvorum för att godkänna transaktioner och låsa indatan för "proof-of-service"-implementeringen[10]
+Till exempel, implementeringen av ett tillitslöst kvorum (se InstantX[9]), vilken använder kvorum för att godkänna transaktioner och låsa indatan för "proof-of-service"-implementeringen[10]
 
-Ett annat exempel för att tillitslöst kvorum kan inkludera nyttjandet av Masternode-nätverket som ett decentraliserat orakel för finansmarknader, genom att möjliggöra säkrade decentraliserade kontrakt. Som exempelkontrakt: Om "Apple Stock [AAPL) är över $300 dec 31 2016 - betala publik nyckel A, i annat fall betala publik nyckel B. 
+Ett annat exempel för att tillitslöst kvorum kan inkludera nyttjandet av Masternode-nätverket som ett decentraliserat orakel för finansmarknader, genom att möjliggöra säkrade decentraliserade kontrakt. Som exempelkontrakt: Om "Apple Stock (AAPL) är över $300 dec 31 2016 - betala publik nyckel A, i annat fall betala publik nyckel B. 
 
 #### 2.4 Uppgifter och "Proof-Of-Service"
 
