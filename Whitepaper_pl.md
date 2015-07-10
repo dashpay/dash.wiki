@@ -17,7 +17,7 @@ Dash jest pierwszą kryptowalutą opartą na pracy Satoshiego Nakamoto oraz zara
 
 Pełne węzły są serwerami działającymi na sieci p2p, umożliwiającymi innym węzłom używanie ich do otrzymywania informacji na temat tego co się dzieje w sieci. Węzły te wymagają dość sporej przepustowości i innych zasobów co zarazem niesie ze sobą poważne koszty. Wynikiem tego jest obserwowany od pewnego czasu [7] stały spadek liczby pełnych węzłów sieci Bitcoina, co z kolei pociągnęło za sobą wydłużenia czasu potrzebnego do rozgłoszenia odkrycia nowego bloku o 40 sekund [14]. Zaproponowanych zostało wiele rozwiązań tego problemu np. program motywacyjny dla Bitnodów [6], albo zasugerowany przez Microsoft Research, nowy plan wynagrodzeń [4]. 
 
-![Grafika 1: Liczba pełnych węzłów Bitcoina wiosną 2014](images/img00.png)
+![Grafika 1: Liczba pełnych węzłów Bitcoina wiosną 2014](images/pl/img00.png)
 _Grafika 1: Liczba pełnych węzłów Bitcoina wiosną 2014_
 
 Węzły te, są niezmiernie ważne do prawidłowego funkcjonowania całej sieci. Dają one klientom Bitcoina możliwość synchronizacji oraz szybkiego rozsyłania wiadomości przez całą sieć. Proponujemy dodanie drugiej sieci, znanej jako sieć  Masternodów. Węzły te, będą dostępne prawie non-stop oraz powinny oferować sieci wymagany poziom usług w zamian za udział w programie wypłat dla Masternodów.
@@ -32,7 +32,7 @@ Aby posiadać Masternoda, węzeł musi mieć na swoim koncie 1000 DASH. Jeśli n
 
 Ponieważ liczba Masternodów może się zmieniać, a wypłaty dla  nich stanowią stały procent nagrody za wykopanie bloku, to oznacza, że oczekiwane wypłaty dla pojedyńczego Masternoda również będą się wahać w zależności od całkowitej liczby wszystkich aktywnych Masternodów. Dzienne wynagrodzenie za utrzymywanie Masternoda, może zostać obliczone według tego oto wzoru:
 
-![(n/t)* r*b*a](images/img01.png)
+![(n/t)* r*b*a](images/pl/img01.png)
 
 Gdzie:
 _n_jest liczbą Masternodów pod kontrolą operatora
@@ -43,7 +43,7 @@ _a_jest średnią wypłatą dla Masternoda (45% średniej nagrody za wykopanie b
 
 Zwrot inwestycji może zostać obliczony w następujący sposób 
 
-![((n/t)*r * b*a*365) / 1000](images/img02.png)
+![((n/t)*r * b*a*365) / 1000](images/pl/img02.png)
 
 Gdzie zmienne są takie same jak powyżej.
 
@@ -100,7 +100,7 @@ Cała praca sprawdzania sieci aby udowodnić, że węzły są aktywne, jest wyko
 
 Aby ktoś mógł oszukać system, atakujący musiałby zostać wybrany sześć razy z rzędu. W przeciwnym wypadku, wykroczenia będą anulowane przez system i inne węzły zostaną wybrane przez system kwor.  
 
-| Masternody pod kontrolą atakującego / Całkowita liczba Masternodów | Ile razy musi zostać wybrany pod rząd | Prawdopodobieństwo sukcesu ![(n/t)r](images/img03.png) | Wymagana ilość DASH |
+| Masternody pod kontrolą atakującego / Całkowita liczba Masternodów | Ile razy musi zostać wybrany pod rząd | Prawdopodobieństwo sukcesu ![(n/t)r](images/pl/img03.png) | Wymagana ilość DASH |
 |---|---|---|---|
 | 1/2300 | 6 | 6.75e-21 | 1000DASH |
 | 10/2300 | 6 | 6.75e-15 | 10,000DASH |
@@ -162,7 +162,7 @@ Aby poprawić wymienialność i utrzymać integralność rejerstru transakcji, p
 #### 3.1  Śledzenie CoinJoin po kwotach
 
 Powszechną srategią wykorzystywaną w implmentacjach CoinJoin w Bitcoinie jest poprostu, łączenie transakcji ze sobą. Strategia ta pozostawia wiele różnych możliwości śledzenia monet użytkownika nawet przez łączone transakcje.
-!Grafika 2: Przykład transakcji CoinJoin pomiędzy dwoma użytkownikami [11][12](images/img04.png)
+!Grafika 2: Przykład transakcji CoinJoin pomiędzy dwoma użytkownikami [11][12](images/pl/img04.png)
 _Grafika 2: Przykład transakcji CoinJoin pomiędzy dwoma użytkownikami [11][12]_
 
 W tej transakcji, 0.05BTC zostało wysłane przez mikser. Aby zidentyfikować źródło pieniędzy, ktoś poprost może dodać liczby z prawej i zobaczyć czy pasują one do którejś z liczb po lewej.
@@ -179,7 +179,7 @@ Trudność przeprowadzenia takiej analizy rośnie wykładniczo wraz z dodniem ko
 W innej zaproponowanej implementacji CoinJoin, możliwe jest aby użytkownik wymieszał monety i przesłał resztę do giełdy lub innego serwisu który zna dane personalne użytkownika. W tej chwili anonimowość przestaje istnieć i pozwala wspomnianemu serwisowi na śedzenie transakcji użytkownika wstecz. Ten typ ataku jest nazywany przez nas "Kojarzenie w przód"(Forward Linking)
 
 
-![Grafika 3: Kojarzenie reszty w przód](images/img05.png)
+![Grafika 3: Kojarzenie reszty w przód](images/pl/img05.png)
 _Grafika 3: Kojarzenie reszty w przód_
 
 W powyższym przykładzie, Alicja anonimizuje 1.2BTC, które jest wysyłane do dwóch adresów wyjściowych jako 1BTC oroaz 0.2BTC. Potem wydaje ona 0.7BTC z adresu który zawiera 1BTC, po czym dostaje 0.3BTC reszty. Te 0.3BTC wysyłane jest na adres, który można zidentyfikować jako należący do Alicji, co automatycznie jest potwierdzeniem, że w poprzedniej transakcji wydała ona 0.7BTC.
@@ -187,7 +187,7 @@ W powyższym przykładzie, Alicja anonimizuje 1.2BTC, które jest wysyłane do d
 Aby zidentyfikować osobę dokonującą anonimowej transakcji, należy zacząć od transakcji z ‘giełdy’ i podążać wstecz przyglądając się każdej poprzedniej transakcji, aż dojdzie się do transakcji: ‘’Alicja anonimowo wysłała 0.7BTC’’. Jeśli w tym wypadku jesteś 'giełdą', to wiesz, że to właśnie twój klient kupował coś przy czym chciał pozostać anonimowy. Ten typ atku jest przez nas nazwany "Atakiem przez kojarzenie reszty".
 
 
-![Grafika 4: Przez kojarzenie reszty](images/img06.png)
+![Grafika 4: Przez kojarzenie reszty](images/pl/img06.png)
 _Grafika 4: Przez kojarzenie reszty_
 
 W drugim przykładzie, Alicja kupuje 1.2BTC z Coinbase, po czym anonimizuje 1BTC przez wysłanie go na adres wyjściowy. Następnie wydaje ona 1BTC otrzymując 0.3BTC reszty. Ta z kolei zostaje wysłana do tego samego adresu, który zawiera wcześniejsze 0.2BTC.
@@ -198,7 +198,7 @@ Przez połączenie reszty z anonimowej transakcji (0.3BTC) razem z resztą jaką
 
 Darksend korzysta z faktu, iż transakcje mogą być wysłane przez wielu nadawców do wielu odbiorców aby łączyć środki ze sobą w taki sposób aby później nie można było ich rozróżnić. Biorąc pod uwagę fakt, że transakcje Darksend są zaprojektowane w taki sposób aby użytkownicy płacili sami sobie, cały system jest bardzo dobrze zabezpieczony przed kradzieżami, a fundusze użytkownków zawsze pozostają bezpieczne. Obecnie do mieszania monet przez Darksend wymaganych jest trzech uczestników.
 
-![Grafika 5: Trzej użytkownicy przesyłają denominowane fundusze we wspólnej transakcji. Użytkownicy płacą sami sobie w postaci nowych wartości wyjściowych, które są poszeregowane w spsób całkowicie losowy.](images/img07).png
+![Grafika 5: Trzej użytkownicy przesyłają denominowane fundusze we wspólnej transakcji. Użytkownicy płacą sami sobie w postaci nowych wartości wyjściowych, które są poszeregowane w spsób całkowicie losowy.](images/pl/img07.png)
 _Grafika 5: Trzej użytkownicy przesyłają denominowane fundusze we wspólnej transakcji. Użytkownicy płacą sami sobie w postaci nowych wartości wyjściowych, które z kolei są poszeregowane w sposób całkowicie losowy._
 
 Aby zwiększyć anonimowość systemu jako całości, proponujemy używanie powszechnych denominacji 0.1DASH, 1DASH, 10DASH oraz 100DASH. W każdej sesji mieszania, wszyscy użytkownicy powinni wysłać te same denominacje jako wartości wejściowe oraz wyjściowe. Co więcej, opłaty powinny być usunięte z transakcji i potrącone hurtowo w osobnej nie mającej nic wspólnego z resztą, transakcji.  
@@ -212,7 +212,7 @@ Darksend jest ograniczony do 1000 DASH na sesję i wymaga wielu sesji aby dokła
 Każda sesja Darksend może być rozważana jako niezależne wydarzenie, zwiększając anonimowość środków użytkownika. Każda sesja jest ograniczona do trzech klientów, więc obserwator ma jeden na trzy szansę na bycie w stanie wyśledzenia transakcji. Aby zwiększyć jakość anonimowości, zastosowane zostało podejście tworzenia transakcji łańcuchowych, które polegają na tym, że fundusze wysyłane są prez wiele Masternodów, jeden po drugim. 
 
 
-| Długość łańcucha | Możliwi użytkownicy ![(n)r](images/img08.png) |
+| Długość łańcucha | Możliwi użytkownicy ![(n)r](images/pl/img08.png) |
 |---|---|
 | 2 | 9 |
 | 4 | 81|
@@ -224,7 +224,7 @@ Tabela 2. Ilu użytkowników może być zatrudnionych przy N sesjach mieszania.
 Podczas łączenia ze sobą transakcji, Masternody teoretycznie mogłyby podglądać fundusze użytkowników gdy te przechodzą przez ich węzły. Z powodu wymogu trzymania przez Masternode 1000 DASH oraz  losowego wyboru Masternoda do mieszania funduszy, nie jest to uważane za poważne zagrożenie.  Prawdopodobieństwo śledzenia transakcji może zostać wyliczone w ten oto sposób:
 
 
-| Liczba Masernodów pod kontrolą atakującego / Całkowita liczba Masternodów | Długość łańcucha | Prawdopodobieńswo powodzenia ![(n/t)r](images/img03.png) | Wymagana ilość DASH |
+| Liczba Masernodów pod kontrolą atakującego / Całkowita liczba Masternodów | Długość łańcucha | Prawdopodobieńswo powodzenia ![(n/t)r](images/pl/img03.png) | Wymagana ilość DASH |
 |---|---|---|---|
 | 10/1010 | 2 | 9.80e-05 | 10,000DASH |
 | 10/1010 | 4 | 9.60e-09 | 10,000DASH |
@@ -282,7 +282,7 @@ Dash stosuje  inne podejście do ograniczania inflacji. Podaż monet zmniejsza s
 
 Produkcja Dash jest zaplanowana tak aby powoli zwalniając swoje tempo ciągnęła się  przez to stulecie aż do następnego. Powinna się ona w końcu zatrzymać całkowicie około roku 2150. 
 
-![Grafika 6: Plan wynagrodzeń za wydobycie bloku](images/img09.png)
+![Grafika 6: Plan wynagrodzeń za wydobycie bloku](images/pl/img09.png)
 _Grafika 6: Plan wynagrodzeń za wydobycie bloku_
 
 ### 6 Podsumowanie
