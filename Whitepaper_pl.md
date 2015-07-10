@@ -162,7 +162,7 @@ Aby poprawić wymienialność i utrzymać integralność rejerstru transakcji, p
 #### 3.1  Śledzenie CoinJoin po kwotach
 
 Powszechną srategią wykorzystywaną w implmentacjach CoinJoin w Bitcoinie jest poprostu, łączenie transakcji ze sobą. Strategia ta pozostawia wiele różnych możliwości śledzenia monet użytkownika nawet przez łączone transakcje.
-!Grafika 2: Przykład transakcji CoinJoin pomiędzy dwoma użytkownikami [11][12](images/pl/img04.png)
+![Grafika 2: Przykład transakcji CoinJoin pomiędzy dwoma użytkownikami [11][12]](images/pl/img04.png)
 _Grafika 2: Przykład transakcji CoinJoin pomiędzy dwoma użytkownikami [11][12]_
 
 W tej transakcji, 0.05BTC zostało wysłane przez mikser. Aby zidentyfikować źródło pieniędzy, ktoś poprost może dodać liczby z prawej i zobaczyć czy pasują one do którejś z liczb po lewej.
