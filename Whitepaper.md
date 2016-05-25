@@ -1,9 +1,9 @@
 ## Dash: A Privacy-Centric Crypto-Currency
 
-Evan Duffield - evan@dashpay.io  
-Daniel Diaz - daniel@dashpay.io
+Evan Duffield - evan@dash.org  
+Daniel Diaz - daniel@dash.org
 
-_**Abstract**. A crypto-currency based on Bitcoin, the work of Satoshi Nakamoto, with various improvements such as a two-tier incentivized network, known as the Masternode network. Included are other improvements such as Darksend, for increasing fungibility and InstantX which allows instant transaction confirmation without a centralized authority._
+_**Abstract**. A crypto-currency based on Bitcoin, the work of Satoshi Nakamoto, with various improvements such as a two-tier incentivized network, known as the Masternode network. Included are other improvements such as PrivateSend, for increasing fungibility and InstantSend which allows instant transaction confirmation without a centralized authority._
 
 ### 1 Introduction
 
@@ -18,6 +18,7 @@ Dash is the first privacy-centric cryptographic currency based on the work of Sa
 Full nodes are servers running on a P2P network, that allow peers to use them to receive updates about the events on the network. These nodes require significant amounts of traffic and other resources that carry substantial cost. As a result, on the Bitcoin network a steady decrease in the amount of these nodes has been observed for some time [7] and as a result block propagation have been upwards of 40 seconds[14]. Many solutions have been proposed such as a new reward scheme by Microsoft Research [4] and the Bitnodes incentive program [6]. 
 
 ![Figure 1: Bitcoin Full nodes in the spring of 2014](images/img00.png)
+
 _Figure 1: Bitcoin Full nodes in the spring of 2014_
 
 These nodes are very important to the health of the network. They provide clients with the ability to synchronize and quick propagation of messages throughout the network. We propose adding a secondary network, known as the Dash Masternode network. These nodes will have high availability and provide a required level of service to the network in order to take part in the Masternode Reward Program.
@@ -82,13 +83,13 @@ Currently the Dash network has ~2,400 active Masternodes[8]. By requiring 1,000D
 
 With the addition of the Masternode network and the collateral requirements, we can use this secondary network to do highly sensitive tasks in a trustless way, where no single entity can control the outcome. By selecting N pseudo random Masternodes from the total pool to perform the same task, these nodes can act as an oracle, without having the whole network do the task.
 
-For an example, implementation of a trustless quorum (see InstantX[9]), which uses quorums to approve transactions and lock the inputs or the proof-of-service implementation[10].
+For an example, implementation of a trustless quorum (see InstantSend[9]), which uses quorums to approve transactions and lock the inputs or the proof-of-service implementation[10].
 
 Another example use for trustless quorums can include utilizing the Masternode network as a decentralized oracle for financial markets, making secure decentralized contracts a possibility. As an example contract, if Apple Stock (AAPL) is over $300 on Dec 31, 2016 pay public key A, otherwise pay public key B. 
 
 #### 2.4 Roles and Proof-Of-Service
 
-Masternodes can provide any number of extra services to the network. As a proof-of-concept, our first implementation included Darksend and InstantX. By utilizing what we call proof-of-service, we can require that these nodes are online, responding and even at the correct block height.
+Masternodes can provide any number of extra services to the network. As a proof-of-concept, our first implementation included PrivateSend and InstantSend. By utilizing what we call proof-of-service, we can require that these nodes are online, responding and even at the correct block height.
 
 Bad actors could also run Masternodes, but not provide any of the quality service that is required of the rest of the network. To reduce the possibility of people using the system to their advantage nodes must ping the rest of the network to ensure they remain active. This work is done by the Masternode network by selecting 2 quorums per block. Quorum A checks the service of Quorum B each block. Quorum A are the closest nodes to the current block hash, while Quorum B are the furthest nodes from said hash.
 
@@ -119,7 +120,7 @@ The selection of Masternodes is pseudo random based on the Quorum system
 
 #### 2.5 Masternode Protocol
 
-The Masternodes are propagated around the network using a series of protocol extensions including a Masternode announce message and Masternode ping message. These two messages are all that is needed to make a node active on the network, beyond these there are other messages for executing a proof-of-service request, Darksend and InstantX.
+The Masternodes are propagated around the network using a series of protocol extensions including a Masternode announce message and Masternode ping message. These two messages are all that is needed to make a node active on the network, beyond these there are other messages for executing a proof-of-service request, PrivateSend and InstantSend.
 
 Masternodes are originally formed by sending 1,000DASH to a specific address in a wallet that will “activate” the node making it capable of being propagated across the network. A secondary private key is created that is used for signing all further messages. The latter key allows the wallet to be completely locked when running in a standalone mode.
 
@@ -147,11 +148,11 @@ We propose a strategy where Masternodes form quorums, select a winning Masternod
 
 When mining on the network, pool software (websites that merge the efforts of individual miners) use the RPC API interface to get information about how to make a block. To pay the Masternodes, this interface must be extended by adding a secondary payee to GetBlockTemplate. Pools then propagate their successfully mined blocks, with a split payment between themselves and a Masternode. 
 
-### 3 Darksend
+### 3 PrivateSend
 
 We believe it is important to have a standard trust-less implementation for improving the privacy of it’s users in the reference client that provides a high degree of privacy. Other clients such as electrum, Android and iPhone will also have the same anonymity layer implemented directly and utilize the protocol extensions. This allows users a common experience anonymizing funds using a well understood system.
 
-Darksend is an improved and extended version of the CoinJoin. In addition to the core concept of CoinJoin, we employ a series of improvements such as decentralization, strong anonymity by using a chaining approach, denominations and passive ahead-of-time mixing.
+PrivateSend is an improved and extended version of the CoinJoin. In addition to the core concept of CoinJoin, we employ a series of improvements such as decentralization, strong anonymity by using a chaining approach, denominations and passive ahead-of-time mixing.
 
 The greatest challenge when improving privacy and fungibility of a crypto-currency is doing it in a way that does not obscure the entire blockchain. In Bitcoin based crypto currencies, one can tell which outputs are unspent and which are not, commonly called UTXO, which stands for unspent transaction output. This results in a public ledger that allows any user to act as guarantor of the integrity of transactions. The Bitcoin protocol is designed to function without the participation of trusted counterparties, in their absence, it is critical that auditing capabilities remain readily accessible to the users through the public blockchain. Our goal is to improve privacy and fungibility without losing these key elements that we believe make a successful currency.
 
@@ -163,6 +164,7 @@ To improve the fungibility and keep the integrity of the public blockchain, we p
 
 A common strategy in existing Bitcoin implementations of CoinJoin is simply merging transactions together. This exposes the users to various methods of following the the users coins through these joined transaction. 
 ![Figure 2: An example CoinJoin transaction with 2 users [11][12]](images/img04.png)
+
 _Figure 2: An example CoinJoin transaction with 2 users [11][12]_
 
 In this transaction, 0.05BTC was sent through the mixer. To identify the source of the money, one simply has to add up the values on the right until they match one of the values on the left.
@@ -180,6 +182,7 @@ In other proposed implementations of CoinJoin, it is possible that a user anonym
 
 
 ![Figure 3: Forward Change Linking](images/img05.png)
+
 _Figure 3: Forward Change Linking_
 
 In this example, Alice anonymizes 1.2BTC, which goes to two outputs, 1BTC and 0.2BTC. She then spends 0.7BTC from the 1BTC output, receiving change of 0.3BTC. That 0.3BTC then goes to an identifiable source, confirming Alice also spent the 0.7BTC in the prior transaction.
@@ -188,6 +191,7 @@ To identify the sender of the anonymous transaction, start at the “exchange”
 
 
 ![Figure 4: Through Change Linking](images/img06.png)
+
 _Figure 4: Through Change Linking_
 
 In the second example, Alice buys 1.2 BTC from coinbase, then anonymizes this amount into a 1BTC output. She then spends the 1BTC, receives change in the amount of 0.3BTC and then combines that with her 0.2BTC earlier change.
@@ -196,9 +200,11 @@ By combining the change from the anonymous transaction (0.3BTC) and the change s
 
 #### 3.3 Improved Privacy and Denial-of-service (DOS) resistance 
 
-Darksend uses the fact that a transaction can be formed by multiple parties and made out to multiple parties to merge funds together in a way where they cannot be uncoupled thereafter. Given that all Darksend transactions are setup for users to pay themselves, the system is highly secure against theft and users coins always remain safe.  Currently to mix using DarkSend requires at least three participants.
+PrivateSend uses the fact that a transaction can be formed by multiple parties and made out to multiple parties to merge funds together in a way where they cannot be uncoupled thereafter. Given that all PrivateSend transactions are setup for users to pay themselves, the system is highly secure against theft and users coins always remain safe.  Currently to mix usi
+ng PrivateSend requires at least three participants.
 
 ![Figure 5: Three users submit denominated funds into a common transaction. Users pay themselves back in the form of new outputs, which are randomly ordered.](images/img07.png)
+
 _Figure 5: Three users submit denominated funds into a common transaction. Users pay themselves back in the form of new outputs, which are randomly ordered._
 
 To improve the privacy of the system as a whole we propose using common denominations of 0.1DASH, 1DASH, 10DASH AND 100DASH. In each mixing session, all users should submit the same denominations as inputs and outputs. In addition to denominations, fees should be removed from the transactions and charged in bulk in separate, sporadic unlinkable transactions.  
@@ -207,9 +213,9 @@ To address the possible DOS attacks, we propose all users submit a transaction a
 
 #### 3.4 Passive Anonymization of funds and chaining
 
-Darksend is limited to 1,000DASH per session and requires multiple sessions to thoroughly anonymize significant amounts of money. To make the user experience easy and make timing attacks very difficult, Darksend runs in a passive mode. At set intervals, a user’s client will request to join with other clients via a Masternode. Upon entry into the Masternode, a queue object is propagated throughout the network detailing the denominations the user is looking to anonymize, but no information that can be used to identify the user.
+PrivateSend is limited to 1,000DASH per session and requires multiple sessions to thoroughly anonymize significant amounts of money. To make the user experience easy and make timing attacks very difficult, PrivateSend runs in a passive mode. At set intervals, a user’s client will request to join with other clients via a Masternode. Upon entry into the Masternode, a queue object is propagated throughout the network detailing the denominations the user is looking to anonymize, but no information that can be used to identify the user.
 
-Each Darksend session can be thought of as an independent event increasing the anonymity of user’s funds. However each session is limited to three clients, so an observer has a one in three chance of being able to follow a transaction. To increase the quality of anonymity provided, a chaining approach is employed, which funds are sent through multiple Masternodes, one after another.
+Each PrivateSend session can be thought of as an independent event increasing the anonymity of user’s funds. However each session is limited to three clients, so an observer has a one in three chance of being able to follow a transaction. To increase the quality of anonymity provided, a chaining approach is employed, which funds are sent through multiple Masternodes, one after another.
 
 
 | Depth Of The Chain | Possible Users ![(n)r](images/img08.png) |
@@ -239,7 +245,7 @@ As transactions are merged, Masternodes can possibly “snoop” on users funds 
 | 2000/3000 | 4 | 19.75% | 2,000,000DASH |
 | 2000/3000 | 8 | 3.90% | 2,000,000DASH |
 
-Table 3. The probability of follow a Darksend transaction on the network given the attacker controls N Nodes. 
+Table 3. The probability of follow a PrivateSend transaction on the network given the attacker controls N Nodes. 
 
 Where:  
 _n_ is the total number of nodes controlled by the attacker  
@@ -254,15 +260,15 @@ Extending the system by blinding Masternodes to the transactions taking place on
 
 #### 3.6 Masternode Blinding via Relay System
 
-In section 3.4 we describe the probabilities of following a single transaction through multiple sessions of Darksend mixing. This can further be addressed by blinding Masternodes, so they cannot see which inputs/outputs belong to which users. To do this we propose a simple relay system that users can use to protect their identity. 
+In section 3.4 we describe the probabilities of following a single transaction through multiple sessions of PrivateSend mixing. This can further be addressed by blinding Masternodes, so they cannot see which inputs/outputs belong to which users. To do this we propose a simple relay system that users can use to protect their identity. 
 
 Instead of a user submitting the inputs and outputs directly into the pool, they will pick a random Masternode from the network and request that it relays the inputs/outputs/signatures to the target Masternode. This means that the Masternode will receive N sets of inputs/outputs and N sets of signatures. Each set belongs to one of the users, but the Masternode can’t know which belongs to which.
 
-### 4 Instant Transactions via InstantX
+### 4 Instant Transactions via InstantSend
 
 By utilizing Masternode quorums, users are able to send and receive instant irreversible transactions. Once a quorum has been formed, the inputs of the transaction are locked to only be spendable in a specific transaction, a transaction lock takes about four seconds to be set currently on the network. If consensus is reached on a lock by the Masternode network, all conflicting transactions or conflicting blocks would be rejected thereafter, unless they matched the exact transaction ID of the lock in place. 
 
-This will allow vendors to use mobile devices in place of traditional POS systems for real world commerce and users to quickly settle face-to-face non commercial transactions as with traditional cash. This is done without a central authority. An extensive overview of this feature can be found in the InstantX white paper[9].
+This will allow vendors to use mobile devices in place of traditional POS systems for real world commerce and users to quickly settle face-to-face non commercial transactions as with traditional cash. This is done without a central authority. An extensive overview of this feature can be found in the InstantSend white paper[9].
 
 ### 5 Additional Improvements
 
@@ -283,6 +289,7 @@ A different approach to restricting the inflation of mining is taken in Dash, us
 Production of Dash is scheduled to carry on throughout this century and onto the next, slowly grinding down until finally near the year 2150, production will cease. 
 
 ![Figure 6: Mining Reward Schedule](images/img09.png)
+
 _Figure 6: Mining Reward Schedule_
 
 ### 6 Conclusion
@@ -299,7 +306,7 @@ This paper introduces various concepts to improve the design of bitcoin resultin
 6. https://getaddr.bitnodes.io/nodes/incentive/
 7. https://medium.com/zapchain-magazine/why-don-t-people-run-bitcoin-nodes-anymore-d4da0b45aae5
 8. https://dashninja.pl/
-9. https://www.dashpay.io/wp-content/uploads/2014/09/InstantTX.pdf
+9. https://www.dash.org/wp-content/uploads/2014/09/InstantTX.pdf
 10. https://github.com/dashpay/dash/blob/master/src/Masternode-pos.cpp
 11. https://blockchain.info/tx/4eb3b2f9fe597d0aef6e43b58bbaa7b8fb727e645fa89f922952f3e57ee6d603
 12. https://blockchain.info/tx/1694122b34c8543d01ad422ce600d59f8d8fde495ac9ddd894edc7139aed7617

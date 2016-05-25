@@ -1,1 +1,1 @@
-## Dash: A Privacy-Centric Crypto-Currency https://www.dashpay.io
+## Dash: A Privacy-Centric Crypto-Currency https://www.dash.org

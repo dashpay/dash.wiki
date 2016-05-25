@@ -1,9 +1,9 @@
 ## Dash: En privatcentrisk kryptovaluta
 
-Evan Duffield - evan@dashpay.io  
-Daniel Diaz - daniel@dashpay.io
+Evan Duffield - evan@dash.org  
+Daniel Diaz - daniel@dash.org
 
-_**Abstract**: En kryptovaluta baserad på Bitcoin, Satoshi Nakamotos verk med olika förbättringar så som ett tvåskiktsincentiviserat nätverk, känd som Masternode-nätverket. Andra förbättringar inkluderar: Darksend för att öka fungibiliteten och InstantX som möjliggör omedelbara överföringsbekräftelser utan en centraliserad auktoritet._
+_**Abstract**: En kryptovaluta baserad på Bitcoin, Satoshi Nakamotos verk med olika förbättringar så som ett tvåskiktsincentiviserat nätverk, känd som Masternode-nätverket. Andra förbättringar inkluderar: PrivateSend för att öka fungibiliteten och InstantSend som möjliggör omedelbara överföringsbekräftelser utan en centraliserad auktoritet._
 
 ### 1 Introduktion
 
@@ -18,6 +18,7 @@ Dash är den första privatcentriska kryptografiska valutan baserad på Satoshi 
 Hela noder är servrar som körs på ett P2P-nätverk vilka tillåter användare att använda dem för att få uppdateringar om händelser inom nätverket. Dessa noder kräver en betydande mängd trafik och andra resuser som bär på omfattande kostnader. På grund av detta har Bitcoin-nätverket sett en stadig minskning av dessa noder under en tid. [7] och därmed har blockspridningen varit uppemot 40 sekunder[14]. Många lösningar har föreslagits så som ett nytt belöningssystem av Microsoft Research [4] och Bitnodes incentivprogram [6]. 
 
 ![Figur 1: Bitcoins hela noder våren 2014](images/img00.png)
+
 _Figur 1: Bitcoins hela noder våren 2014_
 
 Dessa noder är väldigt viktiga för nätverkshälsan. De tillhandahåller klienterna möjligheten att synkronisera och snabba upp spridningen av meddelanden genom nätverket. Vi föreslår ett tillägg av ett sekundärt nätverk, känd som "Dash Masternode"-nätverket. Dessa noder kommer att ha en hög tillgänglighet och tillhandahålla en erforderlig servicenivå till nätverket för att ta del av Masternode-belöningsprogrammet.
@@ -83,13 +84,13 @@ För närvarande har Dash-nätverket ~2400 aktiva Masternoder[8]. Genom att krä
 
 Med tillägget av Masternode-nätverket och säkerhetskraven kan vi använda det sekundära nätverk till att utföra högst känsliga uppgifter på ett tillitslöst vis där ingen enskild part kan kontrollera utkomsten. Genom att att välja "N pseudo random Masternodes" från den totala poolen att utföra samma uppgift kan dessa noder agera som ett orakel utan att hela nätverket måste utföra uppgiften.
 
-Till exempel, implementeringen av ett tillitslöst kvorum (se InstantX[9]), vilken använder kvorum för att godkänna transaktioner och låsa indatan för "proof-of-service"-implementeringen[10]
+Till exempel, implementeringen av ett tillitslöst kvorum (se InstantSend[9]), vilken använder kvorum för att godkänna transaktioner och låsa indatan för "proof-of-service"-implementeringen[10]
 
 Ett annat exempel för att tillitslöst kvorum kan inkludera nyttjandet av Masternode-nätverket som ett decentraliserat orakel för finansmarknader, genom att möjliggöra säkrade decentraliserade kontrakt. Som exempelkontrakt: Om "Apple Stock (AAPL) är över $300 dec 31 2016 - betala publik nyckel A, i annat fall betala publik nyckel B. 
 
 #### 2.4 Uppgifter och "Proof-Of-Service"
 
-Masternoderna kan tillhandahålla vilka antal extratjänster som helst till nätverket. Som ett "proof-of-concept" inkluderades "Darksend" och "InstantX" i vår första implementering. Genom att använda vad vi kallar "proof-of-service" kan vi kräva att dessa noder är online, ger respons och också är på den korrekta blockhöjden.
+Masternoderna kan tillhandahålla vilka antal extratjänster som helst till nätverket. Som ett "proof-of-concept" inkluderades "PrivateSend" och "InstantSend" i vår första implementering. Genom att använda vad vi kallar "proof-of-service" kan vi kräva att dessa noder är online, ger respons och också är på den korrekta blockhöjden.
 
 Skadliga aktörer kan också driva Masternoder men sörjer inte för några kvalitetstjänster som resten av nätverket kräver. För att minska möjligheten att folk använder systemet till deras fördel måste noderna pinga resten av nätverket för att försäkra sig om att de fortfarande är aktiva. Detta arbete görs av Masternode-nätverket genom att välja 2 kvorum per block. Kvorum A kontrollerar tjänsten för Kvorum B varje block. Kvorum A är noderna närmast den aktuella blockhashen medan Kvorum B är noder längst från nämnd hash.
 
@@ -120,7 +121,7 @@ Valet av Masternoderna är pseudoslumpmässigt baserat på Kvorum-systemet
 
 #### 2.5 Masternode-protokoll
 
-Masternoderna är utspridda omkring nätverket och använder en rad olika protokollförlängningar som inkluderar ett Masternode-tillkännagivandemeddelande och Masternode-pingmeddelande. De här två meddelanden är allt som krävs för att göra en nod aktiv på nätverket. Förutom dessa finns det andra meddelanden för att exekvera en "proof-of-service"-begäran, "Darksend" och "InstantX".
+Masternoderna är utspridda omkring nätverket och använder en rad olika protokollförlängningar som inkluderar ett Masternode-tillkännagivandemeddelande och Masternode-pingmeddelande. De här två meddelanden är allt som krävs för att göra en nod aktiv på nätverket. Förutom dessa finns det andra meddelanden för att exekvera en "proof-of-service"-begäran, "PrivateSend" och "InstantSend".
 
 Masternoderna var från början skapade att skicka 1000 DASH till en specifik adress i plånboken som skulle "aktivera" noden och ge den möjlighet att spridas ut genom nätverket. En sekundär privatnyckel skapas som används för att signera alla meddelanden därefter. Den senare nyckeln tillåter plånboken att låsas fullständigt när den i körs i fristående läge.
 
@@ -148,11 +149,11 @@ Vi föreslår en strategi där Masternoderna bildar kvorum, väljer en vinnande 
 
 När man utvinner på nätverket använder pool-mjukvaran (webbsidor som sammanför prestationerna för enskilda utvinnare) RPC API-gränssnitt för att erhålla information om hur man gör ett block. För att betala Masternoderna måste detta gränssnitt utökas genom att lägga till en sekundär betalningsmottagare till "GetBlockTemplate". Poolerna sprider sedan ut sina framgångsrikt utvunna block med en delad betalning mellan sig själva och en Masternode. 
 
-### 3 Darksend
+### 3 PrivateSend
 
 Vi tycker att det är viktigt att ha en tillitslös standardimplementering för att förbättra integriteten för dess användare i referensklienten som ger en hög integritetsnivå. Andra klienter så som electrum, Android och iPhone kommer också snart att ha samma anonymitetsskikt direktimplementerat och nyttja protokolltilläggen. Detta ger användarna en gemensam upplevelse att anonymisera medel genom att använda ett välförståeligt system.
 
-Darksend är en förbättrad och utökad  version av CoinJoin. Utöver CoinJoins kärnkoncept nyttjar vi en rad förbättringar så som decentralisering, kraftfull anonymitet genom att använda en kedjemetod, denominationer och en passiv före tiden-mixning.
+PrivateSend är en förbättrad och utökad  version av CoinJoin. Utöver CoinJoins kärnkoncept nyttjar vi en rad förbättringar så som decentralisering, kraftfull anonymitet genom att använda en kedjemetod, denominationer och en passiv före tiden-mixning.
 
 Den största utmaningen vid förbättringen av integriteten och fungibiliteten av en kryptovaluta är att göra det på ett sådant sätt som inte försvagar hela blockkedjan. I Bitcoin-baserade kryptovalutor kan man se vilka utdatan som är ospenderade och vilka som inte är det, vanligen kallat UTXO. vilket står för ospenderade transaktionsutdatan. Detta betyder att en offentlig liggare tillåter alla användare att agera som en garant för transaktionsintegriteten. Bitcoin-protokollet är designat att fungera utan medverkan av tillitsfulla motparter, i deras frånvaro, är det kritiskt att granskningsmöjligheterna kvarstår redo att användas för användare genom den publika blockkedjan. Vårt mål är att förbättra integriteten och fungibiliteten utan att förlora huvudkomponenterna som vi tror utgör en framgångsrik valuta.
 
@@ -164,6 +165,7 @@ För att förbättra fungibiliteten och behålla den publika blockkedjans integr
 
 En vanlig strategi i nuvarande Bitcoin-implementeringarna av CoinJoin är helt enkelt att sammanslå transaktioner. Detta utsätter användarna för olika metoder av uppföljning av användarnas mynt genom de sammanslagna transaktionerna.
 ![Figur 2: Ett exempel på en CoinJoin-transaktion med 2 användare [11][12]](images/img04.png)
+
 _Figur 2: Ett exempel på en CoinJoin-transaktion med 2 användare [11][12]_
 
 
@@ -182,6 +184,7 @@ I andra föreslagna implementeringar av CoinJoin är det möjligt att en använd
 
 
 ![Figur 3: Vidarebefordra växellänkning](images/img05.png)
+
 _Figur 3: Vidarebefordra växellänkning_
 
 I detta exempel: Alice anonymiserar 1,2BTC som går till två utdatan, 1BTC och 0,2BTC. Sedan spenderar hon 0,7BTC från 1BTC-utdatan och får tillbaka en växel på 0,3BTC. De 0,3BTC går sedan till en identifierbar källa som bekräftar att Alice också spenderade 0,7BTC i den föregående transaktionen.
@@ -190,6 +193,7 @@ För att identifiera sändaren av den anonyma transaktionen, börja vid "börstr
 
 
 ![Figur 4: Through Change Linking](images/img06.png)
+
 _Figur 4: Through Change Linking_
 
 I det andra exemplet: Alice köper 1,2BTC från coinbase sedan anonymiserar hon denna mängd till en 1BTC-utdata. Sedan spenderar hon 1BTC, får växel i mängden 0,3BTC och kombinerar det med hennes tidigare 0,2BTC-växel.
@@ -198,9 +202,10 @@ Genom att kombinera växeln med den anonyma transaktionen (0,3BTC) och växeln h
 
 #### 3.3 Förbättrad integritet och "Denial-of-service"-resistens (DOS) 
 
-Darksend använder faktumet att en transaktion kan bildas genom flera parter och läggas ut till flera parter för att sammanfoga medel tillsammans på ett sätt där de därefter inte kan frånkopplas. Förutsatt att alla Darksend-transaktionerna är inställt så att användarna betalar till sig själva - är systemet mycket stöldsäkert och användarnas mynt hålls alltid säkra. För närvarande krävs åtminstone tre deltagare för att använda Darksend-mixningen.
+PrivateSend använder faktumet att en transaktion kan bildas genom flera parter och läggas ut till flera parter för att sammanfoga medel tillsammans på ett sätt där de därefter inte kan frånkopplas. Förutsatt att alla PrivateSend-transaktionerna är inställt så att användarna betalar till sig själva - är systemet mycket stöldsäkert och användarnas mynt hålls alltid säkra. För närvarande krävs åtminstone tre deltagare för att använda PrivateSend-mixningen.
 
 ![Figur 5: Tre användare matade in denominerade medel till en vanlig transaktion. Användare betalar tillbaka till sig själva i skepnaden av nya utdatan, vilka är slumpmässigt ordnade.](images/img07.png)
+
 _Figur 5: Tre användare matade in denominerade medel till en vanlig transaktion. Användare betalar tillbaka till sig själva i skepnaden av nya utdatan, vilka är slumpmässigt ordnade._
 
 För att förbättra integritetssystemet i sin helhet föreslår vi användning av vanliga denominationer: 0,1DASH, 1DASH, 10DASH och 100DASH. I varje mixningssession borde alla användare lämna in samma denominationer som in- och utdatan. Som tillägg till denominationerna borde avgifterna tas bort från transaktionerna och debiteras som en klumpsumma i en enskild och sporadisk icke-länkbar transaktion.  
@@ -209,9 +214,9 @@ För att beröra de möjliga DOS-attackerna föreslår vi att alla användare l�
 
 #### 3.4 Passiv anonymisering av medel och kedjande
 
-Darksend är begränsad till 1000DASH per session och kräver flera sessioner för att grundligt anonymisera stora mängder pengar. För att göra användarens upplevelse enkel och göra tidattackerna mycket svåra körs Darksend i ett passivt läge. Vid uppgjorda intervaller kommer en användares klient att begära en anslutning till andra klienter via en Masternode. Vid inträdet till Masternoden sprids ett köobjekt genom nätverket som specificerar denominationerna användaren söker anonymisering för, men ingen information som kan användas för att identifiera användaren.
+PrivateSend är begränsad till 1000DASH per session och kräver flera sessioner för att grundligt anonymisera stora mängder pengar. För att göra användarens upplevelse enkel och göra tidattackerna mycket svåra körs PrivateSend i ett passivt läge. Vid uppgjorda intervaller kommer en användares klient att begära en anslutning till andra klienter via en Masternode. Vid inträdet till Masternoden sprids ett köobjekt genom nätverket som specificerar denominationerna användaren söker anonymisering för, men ingen information som kan användas för att identifiera användaren.
 
-Varje Darksend-session kan ses som en fristående händelse som ökar anonymiteten för användarnas medel. Däremot är varje session begränsad till tre klienter, så en observatör har en chans på tre att kunna följa en transaktion. För att öka anonymitetskvaliteten som tillhandahålls - används en kedjemetod, vilka medel skickas genom flera Masternoder, en efter en.
+Varje PrivateSend-session kan ses som en fristående händelse som ökar anonymiteten för användarnas medel. Däremot är varje session begränsad till tre klienter, så en observatör har en chans på tre att kunna följa en transaktion. För att öka anonymitetskvaliteten som tillhandahålls - används en kedjemetod, vilka medel skickas genom flera Masternoder, en efter en.
 
 
 | Kedjedjup | Möjliga Användare ![(n)r](images/img08.png) |
@@ -241,7 +246,7 @@ Då transaktioner sammanslås kan Masternoder möjligen "snoka" i användarmedel
 | 2000/3000 | 4 | 19.75% | 2,000,000DASH |
 | 2000/3000 | 8 | 3.90% | 2,000,000DASH |
 
-Tabell 3. Sannolikheten att följa en Darksend-transaktion på nätverket förutsatt att angriparen kontrollerar N Noder. 
+Tabell 3. Sannolikheten att följa en PrivateSend-transaktion på nätverket förutsatt att angriparen kontrollerar N Noder. 
 
 Där:
 _n_ är de totala antalet noder som kontrolleras av angripare
@@ -256,15 +261,15 @@ Genom att bredda systemet med att förblinda Masternoderna för transaktionerna 
 
 #### 3.6 Masternode-förblindande via distributionssystem
 
-I sektion 3.4 beskriver vi sannolikheterna att följa en enskild transaktion genom flera sessioner av Darksend-mixning. Detta kan vidare tas i itu genom att förblinda Masternoder så att de inte kan se vilka in-/utdatan som tillhör vilka användare. För att göra detta föreslår vi ett enkelt distributionssystem som användarna kan nyttja för att skydda sin identitet. 
+I sektion 3.4 beskriver vi sannolikheterna att följa en enskild transaktion genom flera sessioner av PrivateSend-mixning. Detta kan vidare tas i itu genom att förblinda Masternoder så att de inte kan se vilka in-/utdatan som tillhör vilka användare. För att göra detta föreslår vi ett enkelt distributionssystem som användarna kan nyttja för att skydda sin identitet. 
 
 Istället för att användare lämnar in in- och utdatan direkt till poolen väljer de en Masternode slumpmässigt från nätverket och begär att den distribuerar indatan/utdatan/signaturer till mål-Masternoden. Detta betyder att Masternoden kommer att få N set av in-/utdatan och N set signaturer. Varje set tillhör en av användarna men Masternoden kan inte veta vilken som tillhör vilken.
 
-### 4 Omedelbara transaktioner via InstantX
+### 4 Omedelbara transaktioner via InstantSend
 
 Genom att nyttja Masternode-kvorum kan användare skicka och ta emot omedelbara irreversibla transaktioner. Då ett kvorum har bildats låses transaktionsindatan för att endast kunna vara spenderbara vid en särskild transaktion. Ett transaktionslås tar ungefär fyra sekunder att fastställas på nätverket. Om konsensus nås om ett lås genom Masternode-nätverket kommer alla konflikterande transaktioner eller konflikterande block att avvisas därefter såvida de inte matchar det inrättade låsets exakta transaktions-ID.  
 
-Detta tillåter handlare att använda mobila enheter istället för ett traditionellt POS-system för verklighetshandel och användare att snabbt göra upp ansikte mot ansikte-icke-kommersiella transaktioner som med traditionella pengar. Detta görs utan en centralauktoritet. En övergripande översikt av denna funktion hittas i InstantX-vitpappret[9].
+Detta tillåter handlare att använda mobila enheter istället för ett traditionellt POS-system för verklighetshandel och användare att snabbt göra upp ansikte mot ansikte-icke-kommersiella transaktioner som med traditionella pengar. Detta görs utan en centralauktoritet. En övergripande översikt av denna funktion hittas i InstantSend-vitpappret[9].
 
 ### 5 Ytterligare förbättringar
 
@@ -285,6 +290,7 @@ Ett helt annat tillvägagångssätt för att begränsa utvinningsinflationen gö
 Dash-produktionen är planerad att fortsätta genom detta århundrade och till nästa. Sakta men säkert mals det ned för att slutligen, nära år 2150 kommer produktionen att upphöra. 
 
 ![Figur 6: Utvinningsbelöningsschema](images/img09.png)
+
 _Figur 6: Utvinningsbelöningsschema_
 
 ### 6 Slutsats
@@ -301,7 +307,7 @@ Detta papper introducerar olika koncept för att förbättra Bitcoins design vil
 6. https://getaddr.bitnodes.io/nodes/incentive/
 7. https://medium.com/zapchain-magazine/why-don-t-people-run-bitcoin-nodes-anymore-d4da0b45aae5
 8. https://dashninja.pl/
-9. https://www.dashpay.io/wp-content/uploads/2014/09/InstantTX.pdf
+9. https://www.dash.org/wp-content/uploads/2014/09/InstantTX.pdf
 10. https://github.com/dashpay/dash/blob/master/src/Masternode-pos.cpp
 11. https://blockchain.info/tx/4eb3b2f9fe597d0aef6e43b58bbaa7b8fb727e645fa89f922952f3e57ee6d603
 12. https://blockchain.info/tx/1694122b34c8543d01ad422ce600d59f8d8fde495ac9ddd894edc7139aed7617
