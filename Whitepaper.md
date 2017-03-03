@@ -57,20 +57,19 @@ A special deterministic algorithm is used to create a pseudo-random ordering of 
 Pseudo Code, for selecting a Masternode:
 
     For(mastenode in masternodes){
-        n = masternode.CalculateScore();
+        current_score = masternode.CalculateScore();
 
-        if(n > best_score){
-             best_score = n;
+        if(current_score > best_score){
+             best_score = current_score;
              winning_node = masternode;
         }
     }
 
     CMasterNode::CalculateScore(){
-       n1 = GetProofOfWorkHash(nBlockHeight); // get the hash of this block
-       n2 = Hash(n1); //hash the POW hash to increase the entropy
-       n3 = abs(n2 - masternode_vin);
-        
-       return n3;
+       pow_hash = GetProofOfWorkHash(nBlockHeight); // get the hash of this block
+       pow_hash_hash = Hash(pow_hash); //hash the POW hash to increase the entropy
+       difference = abs(pow_hash_hash - masternode_vin);
+       return difference;
     }
 
 
