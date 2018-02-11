@@ -1,4 +1,5 @@
 <div dir="RTL">
+
 ## داش: عملة رقمية و المتمحورة حول الخصوصية
 
 Evan Duffield - evan@dashpay.io  
