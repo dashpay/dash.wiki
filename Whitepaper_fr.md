@@ -221,7 +221,8 @@ Chaque session PrivateSend peut être pensée comme étant un événement indép
 | 2 | 9 |
 | 4 | 81|
 | 8 |6561|
-Table 2. Nombre d'utilisateurs pouvant être impliqués dans N sessions de mélange.
+
+Tableau 2. Nombre d'utilisateurs pouvant être impliqués dans N sessions de mélange.
 
 #### 3.5 Considérations Liées à la Sécurité
 
@@ -243,7 +244,7 @@ Au fur et à mesure que les transactions sont regroupées, les Masternodes pourr
 | 2000/3000 | 4 | 19.75% | 2 000 000 dashs |
 | 2000/3000 | 8 | 3.90% | 2 000 000 dashs |
 
-Table 3. Probabilité de suivre une transaction PrivateSend dans le réseau quand un attaquant contrôle N noeuds. 
+Tableau 3. Probabilité de suivre une transaction PrivateSend dans le réseau quand un attaquant contrôle N noeuds. 
 
 Avec:  
 _n_ le nombre total de nœuds contrôlés par l'attaquant  
