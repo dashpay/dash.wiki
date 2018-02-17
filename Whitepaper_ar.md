@@ -59,7 +59,7 @@ _a_ هو متوسط مدفوعات ماسترنويد (45٪ من متوسط مب
 رمز الزائفة، لاختيار ماسرنود:
 <div dir=ltr>
 
-For(masternode in masternodes){
+    For(masternode in masternodes){
         current_score = masternode.CalculateScore();
 
         if(current_score > best_score){
