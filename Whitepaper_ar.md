@@ -58,8 +58,9 @@ _a_ هو متوسط مدفوعات ماسترنويد (45٪ من متوسط مب
 
 رمز الزائفة، لاختيار ماسرنود:
 
-    <div dir=ltr>
-For(mastenode in masternodes){
+<div dir=ltr>
+
+For(masternode in masternodes){
         current_score = masternode.CalculateScore();
 
         if(current_score > best_score){
@@ -74,9 +75,8 @@ For(mastenode in masternodes){
        difference = abs(pow_hash_hash - masternode_vin);
        return difference;
     }
+
 </div>
-
-
 
 يمكن تمديد رمز المثال أبعد من ذلك لتوفير تصنيفات ماسرنوديس أيضا، "الثاني"، "الثالث"، "الرابع" ماسترنويد في القائمة التي سيتم اختيارها. 
 
