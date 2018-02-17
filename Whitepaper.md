@@ -222,6 +222,7 @@ Each PrivateSend session can be thought of as an independent event increasing th
 | 2 | 9 |
 | 4 | 81|
 | 8 |6561|
+
 Table 2. How many users could possibly be involved in N mixing sessions.
 
 #### 3.5 Security Considerations
