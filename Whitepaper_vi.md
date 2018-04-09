@@ -92,8 +92,8 @@ Các Masternode có thể cung cấp nhiều các dịch vụ mở rộng cho m�
 
 Những nhân tố xấu cũng có thể chạy các Masternode, nhưng không cung cấp bất kỳ chất lượng dịch vụ theo như yêu cầu của cả mạng lưới. Để giảm khả năng mọi người sử dụng hệ thống để các nút lợi thế của họ phải ping toàn bộ còn lại của mạng lưới để đảm bảo rằng chúng vẫn đang hoạt động. Công việc này được thực hiện bởi mạng lưới các Masternode bằng cách chọn ra 2 quorum cho mỗi khối. Quorum A kiểm tra dịch vụ của Quorum B cho mỗi khối. Quorum A là các nút gần nhất với khối băm hiện tại, trong khi Quorum B là các nút xa nhất với khối băm đã nói.
 
-Masternode A (1) kiểm tra Masternode B (rank 2300) 
-Masternode A (2) kiểm tra Masternode B (rank 2299) 
+Masternode A (1) kiểm tra Masternode B (rank 2300)  
+Masternode A (2) kiểm tra Masternode B (rank 2299)  
 Masternode A (3) kiểm tra Masternode B (rank 2298)
 
 Tất cả các công việc được thực hiện để kiểm tra mạng để chứng minh rằng các nút đang hoạt động được thực hiện bởi chính bản thân mạng Masternode. Xấp xỉ 1% của mạng lưới sẽ được kiểm tra mỗi khối. Điều này dẫn đến toàn mạng được kiểm tra sáu lần mỗi ngày. Để giữ cho hệ thống đảm bảo tính không cần tin cậy, chúng tôi lựa chọn các nút một cách ngẫu nhiên thông qua hệ thống Quorum, rồi chúng tôi cũng yêu cầu tối thiểu sáu vi phạm để huỷ bỏ một nút.
@@ -110,9 +110,9 @@ Tất cả các công việc được thực hiện để kiểm tra mạng đ�
 
 Bảng 1. Xác suất đánh lừa hệ thống đại diện cho một Masternode đã thất bại proof-of-service
 
-Trong đó:
-_n_ là tổng số nút bị kiểm soát bởi kẻ tấn công 
-_t_ là tổng số các Masternode trong toàn mạng 
+Trong đó:  
+_n_ là tổng số nút bị kiểm soát bởi kẻ tấn công  
+_t_ là tổng số các Masternode trong toàn mạng  
 _r_ là độ sâu của chuỗi
 
 Việc lựa chọn các Masternodes là giả ngẫu nhiên dựa trên hệ thống Quorum
