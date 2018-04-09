@@ -247,10 +247,10 @@ Khi các giao dịch được trộn, Masternode có thể "rình mò" ngân qu�
 
 Bảng 3. Xác xuất có thể theo dõi một giao dịch PrivateSend trên mạng khi kẻ tấn công kiểm soát được N nút. 
 
-Trong đó:
-_n_ là tổng số nút bị kiểm soát bởi kẻ tấn công 
-_t_ là tổng số các Masternode trong toàn mạng 
-_r_ là độ sâu của chuỗi  
+Trong đó:  
+_n_ là tổng số nút bị kiểm soát bởi kẻ tấn công  
+_t_ là tổng số các Masternode trong toàn mạng  
+_r_ là độ sâu của chuỗi
 
 Việc chọn các Masternode là ngẫu nhiên.
 
