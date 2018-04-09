@@ -222,7 +222,8 @@ Mỗi phiên PrivateSend có thể được coi là một sự kiện độc l�
 | 2 | 9 |
 | 4 | 81|
 | 8 |6561|
-Table 2. Bao nhiêu người dùng có thể liên quan vào N phiên trộn.
+
+Bảng 2. Bao nhiêu người dùng có thể liên quan vào N phiên trộn.
 
 #### 3.5 Những điều cần xem xét về tính bảo mật
 
