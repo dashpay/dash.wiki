@@ -296,7 +296,8 @@ _Hình 6: Phân bổ phần thưởng đào coin_
 
 Bài viết này giới thiệu rất nhiều khái niệm để cải tiến thiết kế của bitcoin bằng việc tăng tính riêng tư và tính có thể thay thế được cho những người dùng bình thường, giảm sự biến động giá và truyền bá thông điệp lên toàn mạng được nhanh chóng hơn. Tất cả điều này được thực hiện nhờ sử dụng mô hình khuyến khích hai tầng, chứ không phải sử dụng mô hình một tầng như hiện tại trên nhiều loại tiền số như Bitcoin. Bằng việc sử dụng thiết kế mạng thay thế này nó cho phép có thể thêm vào rất nhiều loại dịch vụ như trộn coin phi tập trung, giao dịch tức thời, và những tiên tri phi tập trung sử dụng các quorum của masternode. 
 
-### Tài liệu tham khảo
+
+### Xem tài liệu tham khảo
 
 1. [A peer-to-peer electronic cash system (2008)](https://bitcoin.org/bitcoin.pdf)
 2. http://eprints.qut.edu.au/69169/1/Boyen_accepted_draft.pdf
