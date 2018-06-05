@@ -199,8 +199,7 @@ By combining the change from the anonymous transaction (0.3BTC) and the change s
 
 #### 3.3 Improved Privacy and Denial-of-service (DOS) resistance 
 
-PrivateSend uses the fact that a transaction can be formed by multiple parties and made out to multiple parties to merge funds together in a way where they cannot be uncoupled thereafter. Given that all PrivateSend transactions are setup for users to pay themselves, the system is highly secure against theft and users coins always remain safe.  Currently to mix usi
-ng PrivateSend requires at least three participants.
+PrivateSend uses the fact that a transaction can be formed by multiple parties and made out to multiple parties to merge funds together in a way where they cannot be uncoupled thereafter. Given that all PrivateSend transactions are setup for users to pay themselves, the system is highly secure against theft and users coins always remain safe. Currently to mix using PrivateSend requires at least three participants.
 
 ![Figure 5: Three users submit denominated funds into a common transaction. Users pay themselves back in the form of new outputs, which are randomly ordered.](images/img07.png)
 
