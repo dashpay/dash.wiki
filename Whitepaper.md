@@ -300,7 +300,7 @@ This paper introduces various concepts to improve the design of bitcoin resultin
 7. https://medium.com/zapchain-magazine/why-don-t-people-run-bitcoin-nodes-anymore-d4da0b45aae5
 8. https://dashninja.pl/
 9. https://www.dash.org/wp-content/uploads/2014/09/InstantTX.pdf
-10. https://github.com/dashpay/dash/blob/master/src/Masternode-pos.cpp
+10. https://github.com/dashpay/dash/blob/v0.12.0.0/src/masternode-pos.cpp
 11. https://blockchain.info/tx/4eb3b2f9fe597d0aef6e43b58bbaa7b8fb727e645fa89f922952f3e57ee6d603
 12. https://blockchain.info/tx/1694122b34c8543d01ad422ce600d59f8d8fde495ac9ddd894edc7139aed7617
 13. http://en.wikipedia.org/wiki/NIST_hash_function_competition#Finalists
